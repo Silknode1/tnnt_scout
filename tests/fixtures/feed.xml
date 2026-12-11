@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns:yt="http://www.youtube.com/xml/schemas/2015" xmlns:media="http://search.yahoo.com/mrss/" xmlns="http://www.w3.org/2005/Atom">
+ <title>The Next New Thing</title>
+ <entry>
+  <id>yt:video:NEWEP000001</id>
+  <yt:videoId>NEWEP000001</yt:videoId>
+  <title>Open Source: the top repos of the week</title>
+  <published>2026-12-12T20:00:00+00:00</published>
+  <media:group>
+   <media:title>Open Source: the top repos of the week</media:title>
+   <media:description>Presented by Zapier: https://zapier.com/
+
+Top 10 Repos
+- Brand New Tool – does a thing: https://github.com/acme/brand-new
+- Already Indexed – again: https://github.com/public-apis/public-apis
+- Sponsor: https://github.com/tripleten-com/whatever
+- Topic link: https://github.com/topics/ai
+
+00:00 Intro</media:description>
+   <media:community><media:statistics views="1234"/></media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <yt:videoId>NEWEP000002</yt:videoId>
+  <title>An interview with no repos</title>
+  <published>2026-12-13T20:00:00+00:00</published>
+  <media:group><media:description>Just a chat.</media:description></media:group>
+ </entry>
+</feed>
