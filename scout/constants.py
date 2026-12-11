@@ -19,6 +19,11 @@ TOPIC_QUERIES = [           # extra sweeps for the show's beats and the gaps it 
 ]
 MAX_CANDIDATES = 120        # cap per run, after dedupe against repos.json
 
+# ---------- Episodes (scout/episodes.py) ----------
+CHANNEL_ID = "UCNZEktrsM5oJZ-MK4jKPMOQ"  # The Next New Thing
+EPISODE_FEED_URL = f"https://www.youtube.com/feeds/videos.xml?channel_id={CHANNEL_ID}"  # latest 15 uploads, public
+EPISODE_SKIP_OWNERS = {"tripleten-com"}  # sponsor links, not featured repos
+
 # ---------- Categories (same 18 as the database) ----------
 # Object values per rule 8: same keys on every option.
 CATEGORIES = {

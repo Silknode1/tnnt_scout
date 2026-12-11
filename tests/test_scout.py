@@ -202,3 +202,66 @@ def test_site_build_embeds_data_safely(tmp_path):
     html = out.read_text()
     assert "__" + "DATA__" not in html and "</script><b>" not in html
     assert "Nov 20, 2026" in html and (tmp_path / "_site" / "repos.json").exists()
+
+
+# ---------------- episodes ----------------
+import episodes as E  # noqa: E402
+
+FEED = (ROOT / "tests" / "fixtures" / "feed.xml").read_text()
+
+
+def test_feed_parse_and_repo_extraction():
+    feed = E.parse_feed(FEED)
+    assert [e["video_id"] for e in feed] == ["NEWEP000001", "NEWEP000002"] and feed[0]["view_count"] == 1234
+    links = E.extract_repos(feed[0]["description"])
+    assert [link["slug"] for link in links] == ["acme/brand-new", "public-apis/public-apis"]
+    assert links[0]["label"] == "Brand New Tool – does a thing" and links[0]["section"] == "Top 10 Repos"
+
+
+def test_ingest_adds_new_repo_and_episode_to_existing_and_is_idempotent():
+    db = {"repos": [{"slug": "public-apis/public-apis", "episodes": [], "labels": [], "is_new": True, "link_source": "scout"}]}
+    eps: list = []
+    gh = {"full_name": "acme/brand-new", "html_url": "https://github.com/acme/brand-new", "description": "A thing",
+          "stargazers_count": 10, "forks_count": 2, "license": {"spdx_id": "MIT"}, "topics": ["ai"], "language": "Go",
+          "pushed_at": "2026-12-01T00:00:00Z", "created_at": "2026-11-01T00:00:00Z", "homepage": None}
+    new_eps, new_recs = E.ingest(db, eps, E.parse_feed(FEED), fetch=lambda s: gh if s == "acme/brand-new" else None)
+    assert len(new_eps) == 1 and [r["slug"] for r in new_recs] == ["acme/brand-new"]
+    old = db["repos"][0]
+    assert old["times_featured"] == 1 and old["is_new"] is False and old["first_featured"] == "2026-12-12"
+    assert new_recs[0]["episodes"][0]["section"] == "Top 10 Repos" and new_recs[0]["category"] == "Uncategorized"
+    assert eps[0]["repo_count"] == 2
+    again = E.ingest(db, eps, E.parse_feed(FEED), fetch=lambda s: gh)
+    assert again == ([], []) and len(db["repos"]) == 2 and old["times_featured"] == 1
+
+
+def test_ingest_follows_renamed_repo_to_existing_record():
+    db = {"repos": [{"slug": "acme/new-name", "episodes": [], "labels": [], "moved_from": []}]}
+    feed = [{"video_id": "v", "title": "t", "published_at": "2026-12-12T00:00:00Z", "view_count": 1,
+             "description": "- Tool: https://github.com/acme/old-name"}]
+    gh = {"full_name": "acme/new-name", "html_url": "https://github.com/acme/new-name", "stargazers_count": 1, "forks_count": 0}
+    _, new_recs = E.ingest(db, [], feed, fetch=lambda s: gh)
+    assert new_recs == [] and db["repos"][0]["times_featured"] == 1
+
+
+def test_episodes_run_end_to_end_from_saved_feed(tmp_path):
+    db = tmp_path / "repos.json"
+    db.write_text(json.dumps({"generated": "x", "repos": []}))
+    ep = tmp_path / "episodes.json"
+    ep.write_text("[]")
+    feed = tmp_path / "feed.xml"
+    feed.write_text(FEED)
+    out = E.run(["--db", str(db), "--episodes", str(ep), "--feed-file", str(feed)], client=fake_jev(category="Design & UI"))
+    assert out == {"feed_entries": 2, "new_episodes": 1, "new_repos": 2}
+    saved = json.loads(db.read_text())["repos"]
+    assert {r["slug"] for r in saved} == {"acme/brand-new", "public-apis/public-apis"}
+    assert all(r["found_on_github"] is False for r in saved)  # --feed-file skips GitHub lookups
+
+
+def test_categorize_uses_jev_and_ignores_injection():
+    recs = [{"slug": "a/b", "found_on_github": True, "description": "x", "topics": [], "language": "Go", "homepage": None,
+             "category": "Uncategorized"}]
+    E.categorize(recs, client=fake_jev(category="Security"))
+    assert recs[0]["category"] == "Security"
+    recs[0]["category"] = "Uncategorized"
+    E.categorize(recs, client=fake_jev(category="Security", injection=0.9))
+    assert recs[0]["category"] == "Uncategorized"

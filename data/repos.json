@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10",
+ "generated": "2026-12-11",
  "source": "The Next New Thing YouTube channel (UCNZEktrsM5oJZ-MK4jKPMOQ) video descriptions; GitHub search API for repo stats",
  "repos": [
   {
@@ -65,7 +65,8 @@
    "labels": [
     "REA (Reverse Engineer Anything)",
     "REA \u2014 Recreate Software Features",
-    "rea"
+    "rea",
+    "REA \u2013 Reverse engineering software"
    ],
    "moved_from": [],
    "link_source": "link in video description",
@@ -101,7 +102,7 @@
    "created": "2026-04-14",
    "archived": false,
    "homepage": "https://rea.tools",
-   "times_featured": 3,
+   "times_featured": 4,
    "first_featured": "2026-10-16",
    "episodes": [
     {
@@ -127,6 +128,14 @@
      "url": "https://www.youtube.com/watch?v=rPNKWE4GrWA",
      "views": 46801,
      "section": "Featured repositories"
+    },
+    {
+     "video_id": "qM7dlXtgZwU",
+     "title": "Open Source: Adobe, browser gets past blocks, Apple\u2019s design style, and more",
+     "date": "2026-11-27",
+     "url": "https://www.youtube.com/watch?v=qM7dlXtgZwU",
+     "views": 84286,
+     "section": "Repos Featured"
     }
    ],
    "category": "Coding agents & dev tools",
@@ -712,7 +721,8 @@
    "slug": "firecrawl/firecrawl",
    "url": "https://github.com/firecrawl/firecrawl",
    "labels": [
-    "Firecrawl"
+    "Firecrawl",
+    "Firecrawl GitHub"
    ],
    "moved_from": [],
    "link_source": "chapter name (no link in description)",
@@ -747,7 +757,7 @@
    "created": "2024-04-15",
    "archived": false,
    "homepage": "https://firecrawl.dev",
-   "times_featured": 1,
+   "times_featured": 2,
    "first_featured": "2026-07-24",
    "episodes": [
     {
@@ -757,6 +767,14 @@
      "url": "https://www.youtube.com/watch?v=tX9ANddpAqc",
      "views": 41468,
      "section": "From chapter list (no link in description)"
+    },
+    {
+     "video_id": "6-5ps7sh9wc",
+     "title": "Your agent can scrape the web",
+     "date": "2026-12-01",
+     "url": "https://www.youtube.com/watch?v=6-5ps7sh9wc",
+     "views": 19620,
+     "section": "Links Featured"
     }
    ],
    "category": "Browser automation & scraping",
@@ -4530,7 +4548,9 @@
    "url": "https://github.com/mvanhorn/last30days-skill",
    "labels": [
     "Matt\u2019s repo",
-    "last30days-skill"
+    "last30days-skill",
+    "Last 30 Days Skill \u2013 Research from the last 30 days",
+    "Last 30 Days \u2013 Social research skill"
    ],
    "moved_from": [],
    "link_source": "link in video description",
@@ -4566,7 +4586,7 @@
    "created": "2026-01-23",
    "archived": false,
    "homepage": null,
-   "times_featured": 3,
+   "times_featured": 5,
    "first_featured": "2026-06-12",
    "episodes": [
     {
@@ -4592,6 +4612,22 @@
      "url": "https://www.youtube.com/watch?v=CLXU4RGrU5I",
      "views": 43937,
      "section": "Say hi to Andrew: hi@thenextnewthing.ai"
+    },
+    {
+     "video_id": "9oPorHRKsoY",
+     "title": "Open Source: docusign, grok bot, chatgpt and the top repos of the week",
+     "date": "2026-11-20",
+     "url": "https://www.youtube.com/watch?v=9oPorHRKsoY",
+     "views": 72847,
+     "section": "Top 10 Repos"
+    },
+    {
+     "video_id": "55DdYzVJrdg",
+     "title": "Free local AI, Google design, email with your agent, and the top 10 repos of the week",
+     "date": "2026-12-04",
+     "url": "https://www.youtube.com/watch?v=55DdYzVJrdg",
+     "views": 51286,
+     "section": "Top 10 GitHub Repositories"
     }
    ],
    "category": "OSINT & research data",
@@ -5239,7 +5275,8 @@
    "slug": "coreyhaines31/marketingskills",
    "url": "https://github.com/coreyhaines31/marketingskills",
    "labels": [
-    "Marketing Skills"
+    "Marketing Skills",
+    "Marketing Skills \u2013 Marketing workflows and skills for AI agents"
    ],
    "moved_from": [],
    "link_source": "link in video description",
@@ -5275,7 +5312,7 @@
    "created": "2026-01-15",
    "archived": false,
    "homepage": "https://marketing-skills.com",
-   "times_featured": 2,
+   "times_featured": 3,
    "first_featured": "2026-02-11",
    "episodes": [
     {
@@ -5293,6 +5330,14 @@
      "url": "https://www.youtube.com/watch?v=mIijk28-ZEk",
      "views": 35086,
      "section": "From chapter list (no link in description)"
+    },
+    {
+     "video_id": "-rcNy4nN2lM",
+     "title": "Open Source projects guaranteed to grow your business",
+     "date": "2026-11-19",
+     "url": "https://www.youtube.com/watch?v=-rcNy4nN2lM",
+     "views": 42858,
+     "section": "Repos Featured"
     }
    ],
    "category": "Marketing, SEO & content",
@@ -6051,7 +6096,8 @@
    "labels": [
     "Free LLM API",
     "FreeLLMAPI",
-    "freellmapi"
+    "freellmapi",
+    "Free LLM API \u2013 Access pooled free AI tiers"
    ],
    "moved_from": [],
    "link_source": "link in video description",
@@ -6066,7 +6112,7 @@
    "created": "2026-04-21",
    "archived": false,
    "homepage": "https://freellmapi.co",
-   "times_featured": 6,
+   "times_featured": 7,
    "first_featured": "2026-05-22",
    "episodes": [
     {
@@ -6116,6 +6162,14 @@
      "url": "https://www.youtube.com/watch?v=7rVTo_sy4Po",
      "views": 46061,
      "section": "Repos featured"
+    },
+    {
+     "video_id": "qM7dlXtgZwU",
+     "title": "Open Source: Adobe, browser gets past blocks, Apple\u2019s design style, and more",
+     "date": "2026-11-27",
+     "url": "https://www.youtube.com/watch?v=qM7dlXtgZwU",
+     "views": 84286,
+     "section": "Repos Featured"
     }
    ],
    "category": "Model gateways & local AI",
@@ -6136,7 +6190,9 @@
    "labels": [
     "Alibaba Open Code Review",
     "Open Code Review",
-    "alibaba/open-code-review"
+    "alibaba/open-code-review",
+    "Open Code Review \u2013 AI code review",
+    "Open Code Review \u2013 Alibaba's AI code reviewer"
    ],
    "moved_from": [],
    "link_source": "link in video description",
@@ -6158,7 +6214,7 @@
    "created": "2026-05-18",
    "archived": false,
    "homepage": "https://open-codereview.ai",
-   "times_featured": 3,
+   "times_featured": 5,
    "first_featured": "2026-08-01",
    "episodes": [
     {
@@ -6184,6 +6240,22 @@
      "url": "https://www.youtube.com/watch?v=hlOk-EFUITQ",
      "views": 81791,
      "section": "Repos Featured"
+    },
+    {
+     "video_id": "9oPorHRKsoY",
+     "title": "Open Source: docusign, grok bot, chatgpt and the top repos of the week",
+     "date": "2026-11-20",
+     "url": "https://www.youtube.com/watch?v=9oPorHRKsoY",
+     "views": 72847,
+     "section": "Top 10 Repos"
+    },
+    {
+     "video_id": "55DdYzVJrdg",
+     "title": "Free local AI, Google design, email with your agent, and the top 10 repos of the week",
+     "date": "2026-12-04",
+     "url": "https://www.youtube.com/watch?v=55DdYzVJrdg",
+     "views": 51286,
+     "section": "Top 10 GitHub Repositories"
     }
    ],
    "category": "Coding agents & dev tools",
@@ -7476,7 +7548,8 @@
    "slug": "chatwoot/chatwoot",
    "url": "https://github.com/chatwoot/chatwoot",
    "labels": [
-    "Chatwoot"
+    "Chatwoot",
+    "Chatwoot \u2013 Open-source customer communication platform"
    ],
    "moved_from": [],
    "link_source": "link in video description",
@@ -7511,7 +7584,7 @@
    "created": "2019-08-14",
    "archived": false,
    "homepage": "https://www.chatwoot.com/help-center",
-   "times_featured": 2,
+   "times_featured": 3,
    "first_featured": "2026-09-02",
    "episodes": [
     {
@@ -7529,6 +7602,14 @@
      "url": "https://www.youtube.com/watch?v=kMPyFWFqX5I",
      "views": 65974,
      "section": "Links featured"
+    },
+    {
+     "video_id": "-rcNy4nN2lM",
+     "title": "Open Source projects guaranteed to grow your business",
+     "date": "2026-11-19",
+     "url": "https://www.youtube.com/watch?v=-rcNy4nN2lM",
+     "views": 42858,
+     "section": "Repos Featured"
     }
    ],
    "category": "Self-hosted business apps",
@@ -7648,7 +7729,8 @@
    "slug": "JCodesMore/ai-website-cloner-template",
    "url": "https://github.com/JCodesMore/ai-website-cloner-template",
    "labels": [
-    "AI Website Cloner Template"
+    "AI Website Cloner Template",
+    "AI Website Cloner Template \u2013 Rebuild websites"
    ],
    "moved_from": [],
    "link_source": "chapter name (no link in description)",
@@ -7683,7 +7765,7 @@
    "created": "2026-03-13",
    "archived": false,
    "homepage": "https://dsc.gg/jcodesmore",
-   "times_featured": 1,
+   "times_featured": 2,
    "first_featured": "2026-07-03",
    "episodes": [
     {
@@ -7693,6 +7775,14 @@
      "url": "https://www.youtube.com/watch?v=uvKGZb8pVc8",
      "views": 33069,
      "section": "From chapter list (no link in description)"
+    },
+    {
+     "video_id": "qM7dlXtgZwU",
+     "title": "Open Source: Adobe, browser gets past blocks, Apple\u2019s design style, and more",
+     "date": "2026-11-27",
+     "url": "https://www.youtube.com/watch?v=qM7dlXtgZwU",
+     "views": 84286,
+     "section": "Repos Featured"
     }
    ],
    "category": "Coding agents & dev tools",
@@ -9599,7 +9689,9 @@
    "slug": "meta/astryx",
    "url": "https://github.com/meta/astryx",
    "labels": [
-    "Astryx"
+    "Astryx",
+    "Astryx \u2013 Meta's design system for agents",
+    "Astrix \u2013 Meta's UI kit for agents"
    ],
    "moved_from": [
     "facebook/astryx"
@@ -9616,7 +9708,7 @@
    "created": "2026-01-09",
    "archived": false,
    "homepage": "http://astryx.atmeta.com",
-   "times_featured": 1,
+   "times_featured": 3,
    "first_featured": "2026-07-10",
    "episodes": [
     {
@@ -9626,6 +9718,22 @@
      "url": "https://www.youtube.com/watch?v=QacqRZ0vsD4",
      "views": 40479,
      "section": "From chapter list (no link in description)"
+    },
+    {
+     "video_id": "9oPorHRKsoY",
+     "title": "Open Source: docusign, grok bot, chatgpt and the top repos of the week",
+     "date": "2026-11-20",
+     "url": "https://www.youtube.com/watch?v=9oPorHRKsoY",
+     "views": 72847,
+     "section": "Top 10 Repos"
+    },
+    {
+     "video_id": "55DdYzVJrdg",
+     "title": "Free local AI, Google design, email with your agent, and the top 10 repos of the week",
+     "date": "2026-12-04",
+     "url": "https://www.youtube.com/watch?v=55DdYzVJrdg",
+     "views": 51286,
+     "section": "Top 10 GitHub Repositories"
     }
    ],
    "category": "Design & UI",
@@ -10834,7 +10942,10 @@
    "slug": "milind-soni/OpenMausBot",
    "url": "https://github.com/milind-soni/OpenMausBot",
    "labels": [
-    "OpenMausBot"
+    "OpenMausBot",
+    "GitHub Repo",
+    "OpenMausBot \u2013 GitHub",
+    "OpenMausBot \u2013 Open-source Grok Bot"
    ],
    "moved_from": [],
    "link_source": "link in video description",
@@ -10861,7 +10972,7 @@
    "created": "2026-08-11",
    "archived": false,
    "homepage": "https://www.mausbot.com/",
-   "times_featured": 1,
+   "times_featured": 4,
    "first_featured": "2026-11-13",
    "episodes": [
     {
@@ -10871,6 +10982,30 @@
      "url": "https://www.youtube.com/watch?v=pnZh5PAF3VE",
      "views": 107087,
      "section": "Top 10"
+    },
+    {
+     "video_id": "vPQGXZMCkJU",
+     "title": "I Made a Free Grok Bot (Open Source, No Limits)",
+     "date": "2026-11-17",
+     "url": "https://www.youtube.com/watch?v=vPQGXZMCkJU",
+     "views": 100169,
+     "section": ""
+    },
+    {
+     "video_id": "RweiB44H1n0",
+     "title": "Astra 6.2, Google\u2019s world creator, ChatGPT spends money, and more",
+     "date": "2026-11-19",
+     "url": "https://www.youtube.com/watch?v=RweiB44H1n0",
+     "views": 16799,
+     "section": "AI Agents & Automation"
+    },
+    {
+     "video_id": "9oPorHRKsoY",
+     "title": "Open Source: docusign, grok bot, chatgpt and the top repos of the week",
+     "date": "2026-11-20",
+     "url": "https://www.youtube.com/watch?v=9oPorHRKsoY",
+     "views": 72847,
+     "section": "Bonus"
     }
    ],
    "category": "Agent frameworks & orchestration",
@@ -12330,7 +12465,8 @@
    "slug": "daijro/camoufox",
    "url": "https://github.com/daijro/camoufox",
    "labels": [
-    "Camoufox"
+    "Camoufox",
+    "Camoufox \u2013 Stealth browser"
    ],
    "moved_from": [],
    "link_source": "link in video description",
@@ -12354,7 +12490,7 @@
    "created": "2024-07-26",
    "archived": false,
    "homepage": "https://camoufox.com",
-   "times_featured": 1,
+   "times_featured": 2,
    "first_featured": "2026-10-17",
    "episodes": [
     {
@@ -12364,6 +12500,14 @@
      "url": "https://www.youtube.com/watch?v=0SDz3rjZBC4",
      "views": 7994,
      "section": "Links featured"
+    },
+    {
+     "video_id": "qM7dlXtgZwU",
+     "title": "Open Source: Adobe, browser gets past blocks, Apple\u2019s design style, and more",
+     "date": "2026-11-27",
+     "url": "https://www.youtube.com/watch?v=qM7dlXtgZwU",
+     "views": 84286,
+     "section": "Repos Featured"
     }
    ],
    "category": "Browser automation & scraping",
@@ -12657,7 +12801,8 @@
    "slug": "elie222/inbox-zero",
    "url": "https://github.com/elie222/inbox-zero",
    "labels": [
-    "Inbox Zero"
+    "Inbox Zero",
+    "GitHub"
    ],
    "moved_from": [],
    "link_source": "link in video description",
@@ -12690,7 +12835,7 @@
    "created": "2023-07-12",
    "archived": false,
    "homepage": "https://getinboxzero.com",
-   "times_featured": 2,
+   "times_featured": 3,
    "first_featured": "2026-07-03",
    "episodes": [
     {
@@ -12708,6 +12853,14 @@
      "url": "https://www.youtube.com/watch?v=tqpOfHS5-VY",
      "views": 20850,
      "section": "13. Inbox Zero: Open-Source AI Email Automation"
+    },
+    {
+     "video_id": "g019p6TKQEk",
+     "title": "Playbook: Profit from Open Source",
+     "date": "2026-12-08",
+     "url": "https://www.youtube.com/watch?v=g019p6TKQEk",
+     "views": 30657,
+     "section": "Links Featured"
     }
    ],
    "category": "Personal productivity & utilities",
@@ -13243,7 +13396,8 @@
    "slug": "mautic/mautic",
    "url": "https://github.com/mautic/mautic",
    "labels": [
-    "Mautic"
+    "Mautic",
+    "Mautic \u2013 Open-source marketing automation"
    ],
    "moved_from": [],
    "link_source": "link in video description",
@@ -13271,7 +13425,7 @@
    "created": "2013-08-19",
    "archived": false,
    "homepage": "https://www.mautic.org",
-   "times_featured": 1,
+   "times_featured": 2,
    "first_featured": "2026-09-29",
    "episodes": [
     {
@@ -13281,6 +13435,14 @@
      "url": "https://www.youtube.com/watch?v=kMPyFWFqX5I",
      "views": 65974,
      "section": "Links featured"
+    },
+    {
+     "video_id": "-rcNy4nN2lM",
+     "title": "Open Source projects guaranteed to grow your business",
+     "date": "2026-11-19",
+     "url": "https://www.youtube.com/watch?v=-rcNy4nN2lM",
+     "views": 42858,
+     "section": "Repos Featured"
     }
    ],
    "category": "Marketing, SEO & content",
@@ -13560,7 +13722,9 @@
    "slug": "JuneYaooo/rea-video",
    "url": "https://github.com/JuneYaooo/rea-video",
    "labels": [
-    "REA Video"
+    "REA Video",
+    "REA Video \u2013 Video breakdowns and recreation",
+    "REA Video GitHub"
    ],
    "moved_from": [],
    "link_source": "link in video description",
@@ -13594,7 +13758,7 @@
    "created": "2026-10-29",
    "archived": false,
    "homepage": "https://www.reavideo.ai/",
-   "times_featured": 2,
+   "times_featured": 4,
    "first_featured": "2026-11-12",
    "episodes": [
     {
@@ -13612,6 +13776,22 @@
      "url": "https://www.youtube.com/watch?v=pnZh5PAF3VE",
      "views": 107087,
      "section": "Bonus Repositories"
+    },
+    {
+     "video_id": "qM7dlXtgZwU",
+     "title": "Open Source: Adobe, browser gets past blocks, Apple\u2019s design style, and more",
+     "date": "2026-11-27",
+     "url": "https://www.youtube.com/watch?v=qM7dlXtgZwU",
+     "views": 84286,
+     "section": "Repos Featured"
+    },
+    {
+     "video_id": "ShKiG5yIlos",
+     "title": "Claude\u2019s new free app store, free Grok, copy any video, and more",
+     "date": "2026-12-10",
+     "url": "https://www.youtube.com/watch?v=ShKiG5yIlos",
+     "views": 11182,
+     "section": "Nothing \u2013 Essential and Ear (note)"
     }
    ],
    "category": "Video, image & 3D generation",
@@ -13771,7 +13951,8 @@
    "slug": "elie222/rakazo",
    "url": "https://github.com/elie222/rakazo",
    "labels": [
-    "Rakazo GitHub"
+    "Rakazo GitHub",
+    "Rakazo \u2013 GitHub"
    ],
    "moved_from": [],
    "link_source": "link in video description",
@@ -13796,7 +13977,7 @@
    "created": "2026-08-13",
    "archived": false,
    "homepage": "https://rakazo.com",
-   "times_featured": 1,
+   "times_featured": 3,
    "first_featured": "2026-08-20",
    "episodes": [
     {
@@ -13806,6 +13987,22 @@
      "url": "https://www.youtube.com/watch?v=PdM8YNuLEgc",
      "views": 33438,
      "section": "Links featured"
+    },
+    {
+     "video_id": "RweiB44H1n0",
+     "title": "Astra 6.2, Google\u2019s world creator, ChatGPT spends money, and more",
+     "date": "2026-11-19",
+     "url": "https://www.youtube.com/watch?v=RweiB44H1n0",
+     "views": 16799,
+     "section": "AI Agents & Automation"
+    },
+    {
+     "video_id": "g019p6TKQEk",
+     "title": "Playbook: Profit from Open Source",
+     "date": "2026-12-08",
+     "url": "https://www.youtube.com/watch?v=g019p6TKQEk",
+     "views": 30657,
+     "section": "Links Featured"
     }
    ],
    "category": "Agent frameworks & orchestration",
@@ -14057,7 +14254,8 @@
    "slug": "Osmantic/ODS",
    "url": "https://github.com/Osmantic/ODS",
    "labels": [
-    "Free ODS software we showed"
+    "Free ODS software we showed",
+    "Osmantic/ODS \u2013 Private AI server"
    ],
    "moved_from": [],
    "link_source": "link in video description",
@@ -14089,7 +14287,7 @@
    "created": "2026-02-09",
    "archived": false,
    "homepage": "https://discord.gg/qGVygYada3",
-   "times_featured": 1,
+   "times_featured": 2,
    "first_featured": "2026-08-04",
    "episodes": [
     {
@@ -14099,6 +14297,14 @@
      "url": "https://www.youtube.com/watch?v=kb3es9LS8Wc",
      "views": 14545,
      "section": "Links featured"
+    },
+    {
+     "video_id": "55DdYzVJrdg",
+     "title": "Free local AI, Google design, email with your agent, and the top 10 repos of the week",
+     "date": "2026-12-04",
+     "url": "https://www.youtube.com/watch?v=55DdYzVJrdg",
+     "views": 51286,
+     "section": "Bonus Repositories"
     }
    ],
    "category": "Model gateways & local AI",
@@ -15210,7 +15416,8 @@
    "slug": "Illyism/seo-skills",
    "url": "https://github.com/Illyism/seo-skills",
    "labels": [
-    "SEO Skills on GitHub"
+    "SEO Skills on GitHub",
+    "SEO Skills"
    ],
    "moved_from": [],
    "link_source": "link in video description",
@@ -15246,7 +15453,7 @@
    "created": "2026-06-10",
    "archived": false,
    "homepage": "https://il.ly/skills",
-   "times_featured": 1,
+   "times_featured": 2,
    "first_featured": "2026-11-12",
    "episodes": [
     {
@@ -15256,6 +15463,14 @@
      "url": "https://www.youtube.com/watch?v=-od42nAhUjo",
      "views": 21232,
      "section": "2. Open-source SEO workflows for Claude Code, Cursor, and Codex"
+    },
+    {
+     "video_id": "Gtfxe_hFDs4",
+     "title": "Claude turns artifacts into apps, Gemini computer use, OpenAI will pay you",
+     "date": "2026-11-25",
+     "url": "https://www.youtube.com/watch?v=Gtfxe_hFDs4",
+     "views": 24753,
+     "section": "Links Featured"
     }
    ],
    "category": "Marketing, SEO & content",
@@ -15597,7 +15812,8 @@
    "slug": "every-app/every-app",
    "url": "https://github.com/every-app/every-app",
    "labels": [
-    "Every App"
+    "Every App",
+    "Every App \u2013 Self-hosted business apps"
    ],
    "moved_from": [],
    "link_source": "link in video description",
@@ -15619,7 +15835,7 @@
    "created": "2025-11-13",
    "archived": false,
    "homepage": "https://everyapp.com",
-   "times_featured": 1,
+   "times_featured": 2,
    "first_featured": "2026-10-30",
    "episodes": [
     {
@@ -15629,6 +15845,14 @@
      "url": "https://www.youtube.com/watch?v=-6SHbxdXMRU",
      "views": 50235,
      "section": "Bonus Openers"
+    },
+    {
+     "video_id": "qM7dlXtgZwU",
+     "title": "Open Source: Adobe, browser gets past blocks, Apple\u2019s design style, and more",
+     "date": "2026-11-27",
+     "url": "https://www.youtube.com/watch?v=qM7dlXtgZwU",
+     "views": 84286,
+     "section": "Repos Featured"
     }
    ],
    "category": "Self-hosted business apps",
@@ -18549,9 +18773,11 @@
   {
    "slug": "ollama/ollama",
    "url": "https://github.com/ollama/ollama",
-   "labels": [],
+   "labels": [
+    "Ollama \u2013 Offline AI engine"
+   ],
    "moved_from": [],
-   "link_source": "new find (not covered by the show)",
+   "link_source": "link in video description",
    "found_on_github": true,
    "description": "Get up and running with Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
    "stars": 187260,
@@ -18578,9 +18804,18 @@
    "created": "2023-06-26",
    "archived": false,
    "homepage": "https://ollama.com",
-   "times_featured": 0,
-   "first_featured": null,
-   "episodes": [],
+   "times_featured": 1,
+   "first_featured": "2026-12-04",
+   "episodes": [
+    {
+     "video_id": "55DdYzVJrdg",
+     "title": "Free local AI, Google design, email with your agent, and the top 10 repos of the week",
+     "date": "2026-12-04",
+     "url": "https://www.youtube.com/watch?v=55DdYzVJrdg",
+     "views": 51286,
+     "section": "Bonus Repositories"
+    }
+   ],
    "category": "Model gateways & local AI",
    "tags": [
     "local-llm",
@@ -18589,7 +18824,7 @@
    ],
    "summary": "Runs open models like Qwen, DeepSeek and Gemma on your own computer with one command, so apps and agents can use AI without a paid API.",
    "replaces": "OpenAI API",
-   "is_new": true,
+   "is_new": false,
    "why_fit": "The show leans on free API routers (FreeLLMAPI, OmniRoute) but never covered the core local runtimes most of those tools plug into.",
    "discovery_type": "Underweighted area"
   },
@@ -19738,9 +19973,11 @@
   {
    "slug": "coollabsio/coolify",
    "url": "https://github.com/coollabsio/coolify",
-   "labels": [],
+   "labels": [
+    "Coolify \u2013 Self-hosted hosting platform"
+   ],
    "moved_from": [],
-   "link_source": "new find (not covered by the show)",
+   "link_source": "link in video description",
    "found_on_github": true,
    "description": "An open-source, self-hostable PaaS alternative to Vercel, Heroku & Netlify that lets you easily deploy static sites, databases, full-stack applications and 360+ one-click services on your own servers.",
    "stars": 66143,
@@ -19773,9 +20010,18 @@
    "created": "2021-01-25",
    "archived": false,
    "homepage": "https://coolify.io",
-   "times_featured": 0,
-   "first_featured": null,
-   "episodes": [],
+   "times_featured": 1,
+   "first_featured": "2026-11-27",
+   "episodes": [
+    {
+     "video_id": "qM7dlXtgZwU",
+     "title": "Open Source: Adobe, browser gets past blocks, Apple\u2019s design style, and more",
+     "date": "2026-11-27",
+     "url": "https://www.youtube.com/watch?v=qM7dlXtgZwU",
+     "views": 84286,
+     "section": "Repos Featured"
+    }
+   ],
    "category": "Self-hosted business apps",
    "tags": [
     "paas",
@@ -19784,7 +20030,7 @@
    ],
    "summary": "A self-hosted alternative to Vercel, Heroku and Netlify for deploying apps and databases on your own server.",
    "replaces": "Vercel",
-   "is_new": true,
+   "is_new": false,
    "why_fit": "Pairs with Every App (\"host open-source apps for $5\"); the show recommends dozens of self-hostable apps but not where to host them.",
    "discovery_type": "Alternative to popular"
   },
@@ -23283,6 +23529,1378 @@
    "why_fit": "Scout score 0.721 (momentum 0.008, upkeep 1.0, license 1.0, fit 0.917, maturity 0.993, type_checks 0.935)",
    "discovery_type": "Scout",
    "found_on": "2026-12-10"
+  },
+  {
+   "slug": "ethanplusai/sellbird",
+   "url": "https://github.com/ethanplusai/sellbird",
+   "labels": [
+    "Sellbird \u2013 AI-powered sales prospecting and outreach"
+   ],
+   "moved_from": [],
+   "link_source": "link in video description",
+   "found_on_github": true,
+   "description": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
+   "stars": 10417,
+   "forks": 2081,
+   "language": "Python",
+   "license": "AGPL-3.0",
+   "topics": [
+    "ai-agent",
+    "autonomous-agent",
+    "claude",
+    "claude-code",
+    "codex",
+    "cold-email",
+    "email-verification",
+    "grok",
+    "grok-bot",
+    "harvey",
+    "lead-generation",
+    "outreach",
+    "prospecting",
+    "python",
+    "sales-agent",
+    "sales-automation",
+    "sellbird"
+   ],
+   "last_push": "2026-12-11",
+   "created": "2026-03-12",
+   "archived": false,
+   "homepage": "https://sellbird.ai",
+   "times_featured": 1,
+   "first_featured": "2026-11-19",
+   "episodes": [
+    {
+     "video_id": "-rcNy4nN2lM",
+     "title": "Open Source projects guaranteed to grow your business",
+     "date": "2026-11-19",
+     "url": "https://www.youtube.com/watch?v=-rcNy4nN2lM",
+     "views": 42858,
+     "section": "Repos Featured"
+    }
+   ],
+   "category": "Marketing, SEO & content",
+   "tags": [
+    "sales",
+    "outreach",
+    "prospecting",
+    "agents"
+   ],
+   "summary": "Open-source sales prospecting and outreach platform that runs on your own Claude or Codex agent. Finds leads, writes messages and runs sequences.",
+   "replaces": "Apollo / Outreach",
+   "is_new": false,
+   "why_fit": null,
+   "discovery_type": null
+  },
+  {
+   "slug": "novuhq/novu",
+   "url": "https://github.com/novuhq/novu",
+   "labels": [
+    "Novu \u2013 Customer notifications and payment recovery workflows"
+   ],
+   "moved_from": [],
+   "link_source": "link in video description",
+   "found_on_github": true,
+   "description": "The open-source communication infrastructure for agents and products",
+   "stars": 40495,
+   "forks": 4590,
+   "language": "TypeScript",
+   "license": null,
+   "topics": [
+    "agents",
+    "communication",
+    "email",
+    "inbox",
+    "infrastructure",
+    "nodejs",
+    "notification-center",
+    "notifications",
+    "novu",
+    "push-notifications",
+    "react",
+    "reactjs",
+    "sms",
+    "transactional",
+    "typescript"
+   ],
+   "last_push": "2026-12-10",
+   "created": "2021-08-26",
+   "archived": false,
+   "homepage": "https://go.novu.co/github",
+   "times_featured": 1,
+   "first_featured": "2026-11-19",
+   "episodes": [
+    {
+     "video_id": "-rcNy4nN2lM",
+     "title": "Open Source projects guaranteed to grow your business",
+     "date": "2026-11-19",
+     "url": "https://www.youtube.com/watch?v=-rcNy4nN2lM",
+     "views": 42858,
+     "section": "Repos Featured"
+    }
+   ],
+   "category": "Self-hosted business apps",
+   "tags": [
+    "notifications",
+    "email",
+    "sms",
+    "infrastructure"
+   ],
+   "summary": "Open-source notification infrastructure: email, SMS, push, chat and in-app messages from one API, with workflows and a template editor.",
+   "replaces": "Courier / Knock",
+   "is_new": false,
+   "why_fit": null,
+   "discovery_type": null
+  },
+  {
+   "slug": "makeplane/plane",
+   "url": "https://github.com/makeplane/plane",
+   "labels": [
+    "Plane \u2013 Open-source project management"
+   ],
+   "moved_from": [],
+   "link_source": "link in video description",
+   "found_on_github": true,
+   "description": "\ud83d\udd25\ud83d\udd25\ud83d\udd25 Open-source Jira, Linear, Monday, and ClickUp alternative. Plane is a modern project management platform to manage tasks, sprints, docs, and triage.",
+   "stars": 64108,
+   "forks": 6699,
+   "language": "TypeScript",
+   "license": "AGPL-3.0",
+   "topics": [
+    "boards",
+    "bug-tracker",
+    "django",
+    "docker",
+    "gantt",
+    "issue-tracker",
+    "jira",
+    "jira-alternative",
+    "kanban",
+    "linear",
+    "postgresql",
+    "product-management",
+    "project-management",
+    "project-planning",
+    "python",
+    "react",
+    "redis",
+    "typescipt",
+    "vite",
+    "work-management"
+   ],
+   "last_push": "2026-12-11",
+   "created": "2022-11-19",
+   "archived": false,
+   "homepage": "http://plane.so",
+   "times_featured": 1,
+   "first_featured": "2026-11-19",
+   "episodes": [
+    {
+     "video_id": "-rcNy4nN2lM",
+     "title": "Open Source projects guaranteed to grow your business",
+     "date": "2026-11-19",
+     "url": "https://www.youtube.com/watch?v=-rcNy4nN2lM",
+     "views": 42858,
+     "section": "Repos Featured"
+    }
+   ],
+   "category": "Self-hosted business apps",
+   "tags": [
+    "project-management",
+    "issues",
+    "self-hosted"
+   ],
+   "summary": "Open-source project management with issues, cycles, docs and roadmaps that you can self-host.",
+   "replaces": "Jira / Linear / ClickUp",
+   "is_new": false,
+   "why_fit": null,
+   "discovery_type": null
+  },
+  {
+   "slug": "papermark/papermark",
+   "url": "https://github.com/papermark/papermark",
+   "labels": [
+    "Papermark \u2013 Document sharing and engagement analytics"
+   ],
+   "moved_from": [],
+   "link_source": "link in video description",
+   "found_on_github": true,
+   "description": "Papermark is the open-source DocSend alternative  and secure data rooms with built-in analytics and custom domains.",
+   "stars": 9530,
+   "forks": 1460,
+   "language": "TypeScript",
+   "license": null,
+   "topics": [
+    "dataroom",
+    "next-auth",
+    "nextjs",
+    "open-source",
+    "pdf",
+    "postgresql",
+    "prisma",
+    "tailwindcss",
+    "typescript",
+    "zod"
+   ],
+   "last_push": "2026-08-28",
+   "created": "2023-05-29",
+   "archived": false,
+   "homepage": "https://www.papermark.com",
+   "times_featured": 1,
+   "first_featured": "2026-11-19",
+   "episodes": [
+    {
+     "video_id": "-rcNy4nN2lM",
+     "title": "Open Source projects guaranteed to grow your business",
+     "date": "2026-11-19",
+     "url": "https://www.youtube.com/watch?v=-rcNy4nN2lM",
+     "views": 42858,
+     "section": "Repos Featured"
+    }
+   ],
+   "category": "Self-hosted business apps",
+   "tags": [
+    "documents",
+    "data-room",
+    "analytics"
+   ],
+   "summary": "Open-source document sharing with page-by-page view analytics and secure data rooms.",
+   "replaces": "DocSend",
+   "is_new": false,
+   "why_fit": null,
+   "discovery_type": null
+  },
+  {
+   "slug": "growthbook/growthbook",
+   "url": "https://github.com/growthbook/growthbook",
+   "labels": [
+    "GrowthBook \u2013 Open-source experimentation and A/B testing"
+   ],
+   "moved_from": [],
+   "link_source": "link in video description",
+   "found_on_github": true,
+   "description": "Open Source Feature Flags, Experimentation, and Product Analytics",
+   "stars": 8709,
+   "forks": 940,
+   "language": "TypeScript",
+   "license": null,
+   "topics": [
+    "ab-testing",
+    "abtest",
+    "abtesting",
+    "analytics",
+    "bigquery",
+    "clickhouse",
+    "continuous-delivery",
+    "data-analysis",
+    "data-engineering",
+    "data-science",
+    "databricks",
+    "experimentation",
+    "feature-flagging",
+    "feature-flags",
+    "redshift",
+    "remote-config",
+    "snowflake",
+    "split-testing",
+    "statistics",
+    "warehouse-native"
+   ],
+   "last_push": "2026-12-11",
+   "created": "2021-05-07",
+   "archived": false,
+   "homepage": "https://www.growthbook.io",
+   "times_featured": 1,
+   "first_featured": "2026-11-19",
+   "episodes": [
+    {
+     "video_id": "-rcNy4nN2lM",
+     "title": "Open Source projects guaranteed to grow your business",
+     "date": "2026-11-19",
+     "url": "https://www.youtube.com/watch?v=-rcNy4nN2lM",
+     "views": 42858,
+     "section": "Repos Featured"
+    }
+   ],
+   "category": "Self-hosted business apps",
+   "tags": [
+    "feature-flags",
+    "a-b-testing",
+    "analytics"
+   ],
+   "summary": "Open-source feature flags, A/B testing and product analytics that works on top of your own data warehouse.",
+   "replaces": "LaunchDarkly / Optimizely",
+   "is_new": false,
+   "why_fit": null,
+   "discovery_type": null
+  },
+  {
+   "slug": "formbricks/formbricks",
+   "url": "https://github.com/formbricks/formbricks",
+   "labels": [
+    "Formbricks \u2013 Customer feedback and survey platform"
+   ],
+   "moved_from": [],
+   "link_source": "link in video description",
+   "found_on_github": true,
+   "description": "The Open Source Qualtrics Alternative",
+   "stars": 13356,
+   "forks": 2655,
+   "language": "TypeScript",
+   "license": null,
+   "topics": [
+    "experience-management",
+    "form",
+    "forms",
+    "nextjs",
+    "open-source",
+    "react",
+    "reactjs",
+    "survey",
+    "survey-analysis",
+    "survey-data",
+    "survey-form",
+    "surveys",
+    "tailwindcss",
+    "turborepo",
+    "typeform",
+    "typescript",
+    "xm"
+   ],
+   "last_push": "2026-12-11",
+   "created": "2022-06-06",
+   "archived": false,
+   "homepage": "https://formbricks.com",
+   "times_featured": 1,
+   "first_featured": "2026-11-19",
+   "episodes": [
+    {
+     "video_id": "-rcNy4nN2lM",
+     "title": "Open Source projects guaranteed to grow your business",
+     "date": "2026-11-19",
+     "url": "https://www.youtube.com/watch?v=-rcNy4nN2lM",
+     "views": 42858,
+     "section": "Repos Featured"
+    }
+   ],
+   "category": "Self-hosted business apps",
+   "tags": [
+    "surveys",
+    "feedback",
+    "self-hosted"
+   ],
+   "summary": "Open-source survey and customer-feedback platform for websites, apps and email.",
+   "replaces": "Qualtrics / Typeform",
+   "is_new": false,
+   "why_fit": null,
+   "discovery_type": null
+  },
+  {
+   "slug": "meilisearch/meilisearch",
+   "url": "https://github.com/meilisearch/meilisearch",
+   "labels": [
+    "Meilisearch \u2013 AI-powered search for websites"
+   ],
+   "moved_from": [],
+   "link_source": "link in video description",
+   "found_on_github": true,
+   "description": "A lightning-fast search engine API bringing AI-powered hybrid search to your sites and applications.",
+   "stars": 60190,
+   "forks": 2821,
+   "language": "Rust",
+   "license": null,
+   "topics": [
+    "ai",
+    "api",
+    "app-search",
+    "database",
+    "enterprise-search",
+    "faceting",
+    "full-text-search",
+    "fuzzy-search",
+    "geosearch",
+    "hybrid-search",
+    "instantsearch",
+    "search",
+    "search-as-you-type",
+    "search-engine",
+    "semantic-search",
+    "site-search",
+    "typo-tolerance",
+    "vector-database",
+    "vector-search",
+    "vectors"
+   ],
+   "last_push": "2026-12-10",
+   "created": "2018-04-23",
+   "archived": false,
+   "homepage": "https://www.meilisearch.com",
+   "times_featured": 1,
+   "first_featured": "2026-11-19",
+   "episodes": [
+    {
+     "video_id": "-rcNy4nN2lM",
+     "title": "Open Source projects guaranteed to grow your business",
+     "date": "2026-11-19",
+     "url": "https://www.youtube.com/watch?v=-rcNy4nN2lM",
+     "views": 42858,
+     "section": "Repos Featured"
+    }
+   ],
+   "category": "Memory, context & knowledge",
+   "tags": [
+    "search",
+    "hybrid-search",
+    "api"
+   ],
+   "summary": "Fast search engine API with typo tolerance and AI-powered hybrid (keyword plus vector) search for sites and apps.",
+   "replaces": "Algolia",
+   "is_new": false,
+   "why_fit": null,
+   "discovery_type": null
+  },
+  {
+   "slug": "NYLLON-SOFTWARE/SignuDoc",
+   "url": "https://github.com/NYLLON-SOFTWARE/SignuDoc",
+   "labels": [
+    "SignuDoc \u2013 GitHub",
+    "SignuDoc \u2013 Open-source document signing"
+   ],
+   "moved_from": [],
+   "link_source": "link in video description",
+   "found_on_github": true,
+   "description": "Open-source document signature platform. Not affiliated with DocuSign. ",
+   "stars": 4196,
+   "forks": 944,
+   "language": "TypeScript",
+   "license": "MIT",
+   "topics": [],
+   "last_push": "2026-12-08",
+   "created": "2026-03-26",
+   "archived": false,
+   "homepage": "",
+   "times_featured": 2,
+   "first_featured": "2026-11-19",
+   "episodes": [
+    {
+     "video_id": "RweiB44H1n0",
+     "title": "Astra 6.2, Google\u2019s world creator, ChatGPT spends money, and more",
+     "date": "2026-11-19",
+     "url": "https://www.youtube.com/watch?v=RweiB44H1n0",
+     "views": 16799,
+     "section": "Open-Source Projects & Developer Tools"
+    },
+    {
+     "video_id": "9oPorHRKsoY",
+     "title": "Open Source: docusign, grok bot, chatgpt and the top repos of the week",
+     "date": "2026-11-20",
+     "url": "https://www.youtube.com/watch?v=9oPorHRKsoY",
+     "views": 72847,
+     "section": "Bonus"
+    }
+   ],
+   "category": "Self-hosted business apps",
+   "tags": [
+    "e-signature",
+    "documents",
+    "self-hosted"
+   ],
+   "summary": "Open-source document signing platform you can self-host.",
+   "replaces": "DocuSign",
+   "is_new": false,
+   "why_fit": null,
+   "discovery_type": null
+  },
+  {
+   "slug": "Immortal-Protocols/lastbook",
+   "url": "https://github.com/Immortal-Protocols/lastbook",
+   "labels": [
+    "Lastbook \u2013 Offline survival library"
+   ],
+   "moved_from": [],
+   "link_source": "link in video description",
+   "found_on_github": true,
+   "description": "Offline knowledge AI, maps and videos for survival and rebuilding",
+   "stars": 3281,
+   "forks": 420,
+   "language": "Python",
+   "license": "MIT",
+   "topics": [],
+   "last_push": "2026-12-07",
+   "created": "2026-11-12",
+   "archived": false,
+   "homepage": "lastbook.org",
+   "times_featured": 1,
+   "first_featured": "2026-11-20",
+   "episodes": [
+    {
+     "video_id": "9oPorHRKsoY",
+     "title": "Open Source: docusign, grok bot, chatgpt and the top repos of the week",
+     "date": "2026-11-20",
+     "url": "https://www.youtube.com/watch?v=9oPorHRKsoY",
+     "views": 72847,
+     "section": "Bonus"
+    }
+   ],
+   "category": "Personal productivity & utilities",
+   "tags": [
+    "offline",
+    "survival",
+    "knowledge"
+   ],
+   "summary": "Offline survival library: local AI, maps and videos for when the internet is down.",
+   "replaces": null,
+   "is_new": false,
+   "why_fit": null,
+   "discovery_type": null
+  },
+  {
+   "slug": "backnotprop/plannotator",
+   "url": "https://github.com/backnotprop/plannotator",
+   "labels": [
+    "Plannotator \u2013 Plan review for coding agents",
+    "Plannotator \u2013 Review coding agent plans"
+   ],
+   "moved_from": [],
+   "link_source": "link in video description",
+   "found_on_github": true,
+   "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click. ",
+   "stars": 17171,
+   "forks": 1401,
+   "language": "TypeScript",
+   "license": "Apache-2.0",
+   "topics": [
+    "agents",
+    "claude-code",
+    "code-review",
+    "codex",
+    "obsidian",
+    "opencode",
+    "pi-mono",
+    "plan-mode",
+    "skills"
+   ],
+   "last_push": "2026-12-11",
+   "created": "2025-12-28",
+   "archived": false,
+   "homepage": "https://plannotator.ai",
+   "times_featured": 2,
+   "first_featured": "2026-11-20",
+   "episodes": [
+    {
+     "video_id": "9oPorHRKsoY",
+     "title": "Open Source: docusign, grok bot, chatgpt and the top repos of the week",
+     "date": "2026-11-20",
+     "url": "https://www.youtube.com/watch?v=9oPorHRKsoY",
+     "views": 72847,
+     "section": "Top 10 Repos"
+    },
+    {
+     "video_id": "55DdYzVJrdg",
+     "title": "Free local AI, Google design, email with your agent, and the top 10 repos of the week",
+     "date": "2026-12-04",
+     "url": "https://www.youtube.com/watch?v=55DdYzVJrdg",
+     "views": 51286,
+     "section": "Top 10 GitHub Repositories"
+    }
+   ],
+   "category": "Coding agents & dev tools",
+   "tags": [
+    "plan-review",
+    "annotation",
+    "claude-code"
+   ],
+   "summary": "Workspace for reviewing and annotating a coding agent's plan before it builds, so you can steer it in the loop.",
+   "replaces": null,
+   "is_new": false,
+   "why_fit": null,
+   "discovery_type": null
+  },
+  {
+   "slug": "google-labs-code/stitch-skills",
+   "url": "https://github.com/google-labs-code/stitch-skills",
+   "labels": [
+    "Stitch Skills \u2013 Design skills for Google Stitch",
+    "Stitch Skills \u2013 Google Stitch design skills"
+   ],
+   "moved_from": [],
+   "link_source": "link in video description",
+   "found_on_github": true,
+   "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+   "stars": 17775,
+   "forks": 1828,
+   "language": "TypeScript",
+   "license": "Apache-2.0",
+   "topics": [],
+   "last_push": "2026-12-10",
+   "created": "2026-01-16",
+   "archived": false,
+   "homepage": "https://stitch.withgoogle.com/docs/mcp/setup",
+   "times_featured": 2,
+   "first_featured": "2026-11-20",
+   "episodes": [
+    {
+     "video_id": "9oPorHRKsoY",
+     "title": "Open Source: docusign, grok bot, chatgpt and the top repos of the week",
+     "date": "2026-11-20",
+     "url": "https://www.youtube.com/watch?v=9oPorHRKsoY",
+     "views": 72847,
+     "section": "Top 10 Repos"
+    },
+    {
+     "video_id": "55DdYzVJrdg",
+     "title": "Free local AI, Google design, email with your agent, and the top 10 repos of the week",
+     "date": "2026-12-04",
+     "url": "https://www.youtube.com/watch?v=55DdYzVJrdg",
+     "views": 51286,
+     "section": "Top 10 GitHub Repositories"
+    }
+   ],
+   "category": "Agent skills & plugins",
+   "tags": [
+    "design",
+    "skills",
+    "mcp"
+   ],
+   "summary": "Google's library of agent skills for the Stitch design MCP server, for generating and refining UI designs from a coding agent.",
+   "replaces": null,
+   "is_new": false,
+   "why_fit": null,
+   "discovery_type": null
+  },
+  {
+   "slug": "GoogleChrome/modern-web-guidance-src",
+   "url": "https://github.com/GoogleChrome/modern-web-guidance-src",
+   "labels": [
+    "Modern Web Guidance \u2013 Web know-how for coding agents",
+    "Modern Web Guidance \u2013 Web knowledge for agents"
+   ],
+   "moved_from": [],
+   "link_source": "link in video description",
+   "found_on_github": true,
+   "description": "Keep your coding agent up to date with the latest web best practices",
+   "stars": 12850,
+   "forks": 764,
+   "language": "TypeScript",
+   "license": "Apache-2.0",
+   "topics": [],
+   "last_push": "2026-12-11",
+   "created": "2026-01-27",
+   "archived": false,
+   "homepage": "https://goo.gle/modern-web-guidance",
+   "times_featured": 2,
+   "first_featured": "2026-11-20",
+   "episodes": [
+    {
+     "video_id": "9oPorHRKsoY",
+     "title": "Open Source: docusign, grok bot, chatgpt and the top repos of the week",
+     "date": "2026-11-20",
+     "url": "https://www.youtube.com/watch?v=9oPorHRKsoY",
+     "views": 72847,
+     "section": "Top 10 Repos"
+    },
+    {
+     "video_id": "55DdYzVJrdg",
+     "title": "Free local AI, Google design, email with your agent, and the top 10 repos of the week",
+     "date": "2026-12-04",
+     "url": "https://www.youtube.com/watch?v=55DdYzVJrdg",
+     "views": 51286,
+     "section": "Top 10 GitHub Repositories"
+    }
+   ],
+   "category": "Agent skills & plugins",
+   "tags": [
+    "web",
+    "best-practices",
+    "coding-agents"
+   ],
+   "summary": "Chrome team's up-to-date web platform guidance packaged for coding agents, so they write modern HTML, CSS and JS.",
+   "replaces": null,
+   "is_new": false,
+   "why_fit": null,
+   "discovery_type": null
+  },
+  {
+   "slug": "ChromeDevTools/chrome-devtools-mcp",
+   "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+   "labels": [
+    "Chrome DevTools MCP \u2013 Chrome tools for AI agents",
+    "Chrome DevTools MCP \u2013 Chrome tools for agents"
+   ],
+   "moved_from": [],
+   "link_source": "link in video description",
+   "found_on_github": true,
+   "description": "Chrome DevTools for coding agents",
+   "stars": 63326,
+   "forks": 5319,
+   "language": "TypeScript",
+   "license": "Apache-2.0",
+   "topics": [
+    "browser",
+    "chrome",
+    "chrome-devtools",
+    "debugging",
+    "devtools",
+    "mcp",
+    "mcp-server",
+    "puppeteer"
+   ],
+   "last_push": "2026-12-11",
+   "created": "2025-09-11",
+   "archived": false,
+   "homepage": "https://developer.chrome.com/docs/devtools/agents",
+   "times_featured": 2,
+   "first_featured": "2026-11-20",
+   "episodes": [
+    {
+     "video_id": "9oPorHRKsoY",
+     "title": "Open Source: docusign, grok bot, chatgpt and the top repos of the week",
+     "date": "2026-11-20",
+     "url": "https://www.youtube.com/watch?v=9oPorHRKsoY",
+     "views": 72847,
+     "section": "Top 10 Repos"
+    },
+    {
+     "video_id": "55DdYzVJrdg",
+     "title": "Free local AI, Google design, email with your agent, and the top 10 repos of the week",
+     "date": "2026-12-04",
+     "url": "https://www.youtube.com/watch?v=55DdYzVJrdg",
+     "views": 51286,
+     "section": "Top 10 GitHub Repositories"
+    }
+   ],
+   "category": "Browser automation & scraping",
+   "tags": [
+    "mcp",
+    "devtools",
+    "debugging"
+   ],
+   "summary": "Official MCP server that gives coding agents Chrome DevTools: inspect pages, read console and network, profile performance.",
+   "replaces": null,
+   "is_new": false,
+   "why_fit": null,
+   "discovery_type": null
+  },
+  {
+   "slug": "tradermonty/claude-trading-skills",
+   "url": "https://github.com/tradermonty/claude-trading-skills",
+   "labels": [
+    "Claude Trading Skills \u2013 Playbooks for traders",
+    "Claude Trading Skills \u2013 Trading workflows for Claude"
+   ],
+   "moved_from": [],
+   "link_source": "link in video description",
+   "found_on_github": true,
+   "description": "Claude Code skills for equity investors and traders \u2014 market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
+   "stars": 10574,
+   "forks": 1561,
+   "language": "Python",
+   "license": "MIT",
+   "topics": [],
+   "last_push": "2026-12-11",
+   "created": "2025-10-19",
+   "archived": false,
+   "homepage": "https://tradermonty.github.io/claude-trading-skills/",
+   "times_featured": 2,
+   "first_featured": "2026-11-20",
+   "episodes": [
+    {
+     "video_id": "9oPorHRKsoY",
+     "title": "Open Source: docusign, grok bot, chatgpt and the top repos of the week",
+     "date": "2026-11-20",
+     "url": "https://www.youtube.com/watch?v=9oPorHRKsoY",
+     "views": 72847,
+     "section": "Top 10 Repos"
+    },
+    {
+     "video_id": "55DdYzVJrdg",
+     "title": "Free local AI, Google design, email with your agent, and the top 10 repos of the week",
+     "date": "2026-12-04",
+     "url": "https://www.youtube.com/watch?v=55DdYzVJrdg",
+     "views": 51286,
+     "section": "Top 10 GitHub Repositories"
+    }
+   ],
+   "category": "Finance & trading",
+   "tags": [
+    "trading",
+    "skills",
+    "claude-code"
+   ],
+   "summary": "Claude Code skills for investors and traders: market analysis, technical charting, screening and trade journaling.",
+   "replaces": null,
+   "is_new": false,
+   "why_fit": null,
+   "discovery_type": null
+  },
+  {
+   "slug": "ag-ui-protocol/ag-ui",
+   "url": "https://github.com/ag-ui-protocol/ag-ui",
+   "labels": [
+    "AG-UI \u2013 Agent-to-app protocol",
+    "AG-UI \u2013 Connect AI agents to apps"
+   ],
+   "moved_from": [],
+   "link_source": "link in video description",
+   "found_on_github": true,
+   "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
+   "stars": 22833,
+   "forks": 2025,
+   "language": "TypeScript",
+   "license": "MIT",
+   "topics": [
+    "ag-ui-protocol",
+    "agent-frontend",
+    "agent-ui",
+    "agentic-workflow",
+    "ai-agents"
+   ],
+   "last_push": "2026-12-11",
+   "created": "2025-05-07",
+   "archived": false,
+   "homepage": "https://ag-ui.com",
+   "times_featured": 2,
+   "first_featured": "2026-11-20",
+   "episodes": [
+    {
+     "video_id": "9oPorHRKsoY",
+     "title": "Open Source: docusign, grok bot, chatgpt and the top repos of the week",
+     "date": "2026-11-20",
+     "url": "https://www.youtube.com/watch?v=9oPorHRKsoY",
+     "views": 72847,
+     "section": "Top 10 Repos"
+    },
+    {
+     "video_id": "55DdYzVJrdg",
+     "title": "Free local AI, Google design, email with your agent, and the top 10 repos of the week",
+     "date": "2026-12-04",
+     "url": "https://www.youtube.com/watch?v=55DdYzVJrdg",
+     "views": 51286,
+     "section": "Top 10 GitHub Repositories"
+    }
+   ],
+   "category": "Agent frameworks & orchestration",
+   "tags": [
+    "protocol",
+    "frontend",
+    "agents"
+   ],
+   "summary": "Agent-User Interaction protocol: a standard way to stream an agent's messages, tool calls and state into a frontend app.",
+   "replaces": null,
+   "is_new": false,
+   "why_fit": null,
+   "discovery_type": null
+  },
+  {
+   "slug": "pookjw/HermesEnabler",
+   "url": "https://github.com/pookjw/HermesEnabler",
+   "labels": [
+    "HermesEnabler \u2013 Apple Watch face unlocker"
+   ],
+   "moved_from": [],
+   "link_source": "link in video description",
+   "found_on_github": true,
+   "description": "Enable Herm\u00e8s Watch Faces on any Apple Watch devices",
+   "stars": 2836,
+   "forks": 220,
+   "language": "Objective-C",
+   "license": "MIT",
+   "topics": [],
+   "last_push": "2026-11-30",
+   "created": "2024-12-14",
+   "archived": false,
+   "homepage": null,
+   "times_featured": 1,
+   "first_featured": "2026-11-20",
+   "episodes": [
+    {
+     "video_id": "9oPorHRKsoY",
+     "title": "Open Source: docusign, grok bot, chatgpt and the top repos of the week",
+     "date": "2026-11-20",
+     "url": "https://www.youtube.com/watch?v=9oPorHRKsoY",
+     "views": 72847,
+     "section": "Top 10 Repos"
+    }
+   ],
+   "category": "Personal productivity & utilities",
+   "tags": [
+    "apple-watch",
+    "watch-faces",
+    "ios"
+   ],
+   "summary": "Unlocks the Herm\u00e8s watch faces on any Apple Watch.",
+   "replaces": null,
+   "is_new": false,
+   "why_fit": null,
+   "discovery_type": null
+  },
+  {
+   "slug": "DistinctZA/patina",
+   "url": "https://github.com/DistinctZA/patina",
+   "labels": [
+    "Patina \u2013 Dual-pane file manager and Finder alternative"
+   ],
+   "moved_from": [],
+   "link_source": "link in video description",
+   "found_on_github": true,
+   "description": "Free, open-source dual-pane file manager for macOS. A fast, keyboard-friendly Finder alternative built with Rust and Tauri.",
+   "stars": 10,
+   "forks": 1,
+   "language": "Svelte",
+   "license": "MIT",
+   "topics": [
+    "dual-pane",
+    "file-explorer",
+    "file-manager",
+    "finder-alternative",
+    "macos",
+    "macos-app",
+    "open-source",
+    "orthodox-file-manager",
+    "rust",
+    "svelte",
+    "tauri",
+    "two-pane"
+   ],
+   "last_push": "2026-11-18",
+   "created": "2026-10-26",
+   "archived": false,
+   "homepage": null,
+   "times_featured": 1,
+   "first_featured": "2026-11-20",
+   "episodes": [
+    {
+     "video_id": "9oPorHRKsoY",
+     "title": "Open Source: docusign, grok bot, chatgpt and the top repos of the week",
+     "date": "2026-11-20",
+     "url": "https://www.youtube.com/watch?v=9oPorHRKsoY",
+     "views": 72847,
+     "section": "First Stars"
+    }
+   ],
+   "category": "Personal productivity & utilities",
+   "tags": [
+    "macos",
+    "file-manager",
+    "keyboard"
+   ],
+   "summary": "Free dual-pane, keyboard-friendly file manager for macOS.",
+   "replaces": "Finder",
+   "is_new": false,
+   "why_fit": null,
+   "discovery_type": null
+  },
+  {
+   "slug": "graphed-inc/marketing-skills",
+   "url": "https://github.com/graphed-inc/marketing-skills",
+   "labels": [
+    "Ad Spy GitHub"
+   ],
+   "moved_from": [],
+   "link_source": "link in video description",
+   "found_on_github": true,
+   "description": "Skills for your coding agent to do marketing and sales.",
+   "stars": 384,
+   "forks": 58,
+   "language": "TypeScript",
+   "license": "MIT",
+   "topics": [],
+   "last_push": "2026-12-09",
+   "created": "2026-08-09",
+   "archived": false,
+   "homepage": "https://graphed.com",
+   "times_featured": 1,
+   "first_featured": "2026-11-25",
+   "episodes": [
+    {
+     "video_id": "Gtfxe_hFDs4",
+     "title": "Claude turns artifacts into apps, Gemini computer use, OpenAI will pay you",
+     "date": "2026-11-25",
+     "url": "https://www.youtube.com/watch?v=Gtfxe_hFDs4",
+     "views": 24753,
+     "section": "Links Featured"
+    }
+   ],
+   "category": "Agent skills & plugins",
+   "tags": [
+    "marketing",
+    "sales",
+    "ad-research"
+   ],
+   "summary": "Skills that let a coding agent do marketing and sales work, including spying on competitors' ads.",
+   "replaces": null,
+   "is_new": false,
+   "why_fit": null,
+   "discovery_type": null
+  },
+  {
+   "slug": "theunwindfront/safepaste-ai-extension",
+   "url": "https://github.com/theunwindfront/safepaste-ai-extension",
+   "labels": [
+    "SafePaste GitHub"
+   ],
+   "moved_from": [],
+   "link_source": "link in video description",
+   "found_on_github": false,
+   "description": null,
+   "stars": null,
+   "forks": null,
+   "language": null,
+   "license": null,
+   "topics": [],
+   "last_push": null,
+   "created": null,
+   "archived": false,
+   "homepage": null,
+   "times_featured": 1,
+   "first_featured": "2026-11-25",
+   "episodes": [
+    {
+     "video_id": "Gtfxe_hFDs4",
+     "title": "Claude turns artifacts into apps, Gemini computer use, OpenAI will pay you",
+     "date": "2026-11-25",
+     "url": "https://www.youtube.com/watch?v=Gtfxe_hFDs4",
+     "views": 24753,
+     "section": "Links Featured"
+    }
+   ],
+   "category": "Security",
+   "tags": [
+    "privacy",
+    "browser-extension",
+    "redaction"
+   ],
+   "summary": "Browser extension that strips sensitive data before you paste into an AI chat. Linked in the episode but not found on GitHub.",
+   "replaces": null,
+   "is_new": false,
+   "why_fit": null,
+   "discovery_type": null
+  },
+  {
+   "slug": "VoltAgent/awesome-design-md",
+   "url": "https://github.com/VoltAgent/awesome-design-md",
+   "labels": [
+    "Awesome Design MD \u2013 Design files for AI"
+   ],
+   "moved_from": [],
+   "link_source": "link in video description",
+   "found_on_github": true,
+   "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+   "stars": 138883,
+   "forks": 15134,
+   "language": null,
+   "license": "MIT",
+   "topics": [
+    "awesome-list",
+    "design-md",
+    "design-system",
+    "design-tokens",
+    "figma",
+    "landing-page",
+    "vibe-coding",
+    "vibe-design",
+    "vibecoding"
+   ],
+   "last_push": "2026-12-06",
+   "created": "2026-03-31",
+   "archived": false,
+   "homepage": "https://getdesign.md/design-md-pro",
+   "times_featured": 1,
+   "first_featured": "2026-11-27",
+   "episodes": [
+    {
+     "video_id": "qM7dlXtgZwU",
+     "title": "Open Source: Adobe, browser gets past blocks, Apple\u2019s design style, and more",
+     "date": "2026-11-27",
+     "url": "https://www.youtube.com/watch?v=qM7dlXtgZwU",
+     "views": 84286,
+     "section": "Repos Featured"
+    }
+   ],
+   "category": "Design & UI",
+   "tags": [
+    "design-systems",
+    "design-md",
+    "agents"
+   ],
+   "summary": "Collection of DESIGN.md files describing popular brands' design systems, to drop into a repo so your agent matches the style.",
+   "replaces": null,
+   "is_new": false,
+   "why_fit": null,
+   "discovery_type": null
+  },
+  {
+   "slug": "nexu-io/open-design",
+   "url": "https://github.com/nexu-io/open-design",
+   "labels": [
+    "Open Design \u2013 AI design workspace"
+   ],
+   "moved_from": [],
+   "link_source": "link in video description",
+   "found_on_github": true,
+   "description": "The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange feedback, and iterate together in one workspace.",
+   "stars": 111889,
+   "forks": 12586,
+   "language": "TypeScript",
+   "license": "Apache-2.0",
+   "topics": [
+    "agent-skills",
+    "ai-design",
+    "byok",
+    "claude-code-for-design",
+    "claude-design",
+    "codex-design",
+    "cursor-design",
+    "deepseek",
+    "deepseek-harness",
+    "design-systems",
+    "desktop-app",
+    "desktop-apps",
+    "dsh",
+    "dsh-plugin",
+    "figma-alternative",
+    "hermes-agent",
+    "local-first",
+    "prototyping",
+    "ui-generator",
+    "vibe-coding"
+   ],
+   "last_push": "2026-12-11",
+   "created": "2026-04-28",
+   "archived": false,
+   "homepage": "https://open-design.ai",
+   "times_featured": 1,
+   "first_featured": "2026-11-27",
+   "episodes": [
+    {
+     "video_id": "qM7dlXtgZwU",
+     "title": "Open Source: Adobe, browser gets past blocks, Apple\u2019s design style, and more",
+     "date": "2026-11-27",
+     "url": "https://www.youtube.com/watch?v=qM7dlXtgZwU",
+     "views": 84286,
+     "section": "Repos Featured"
+    }
+   ],
+   "category": "Design & UI",
+   "tags": [
+    "design",
+    "local-first",
+    "agents"
+   ],
+   "summary": "Local-first, open-source AI design workspace for creating UI, motion and graphics with agents.",
+   "replaces": "Figma Make / Claude Design",
+   "is_new": false,
+   "why_fit": null,
+   "discovery_type": null
+  },
+  {
+   "slug": "a-ghorbani/pocketpal-ai",
+   "url": "https://github.com/a-ghorbani/pocketpal-ai",
+   "labels": [
+    "PocketPal AI \u2013 Offline AI on your phone"
+   ],
+   "moved_from": [],
+   "link_source": "link in video description",
+   "found_on_github": true,
+   "description": "An app that brings language models directly to your phone.",
+   "stars": 10273,
+   "forks": 1276,
+   "language": "TypeScript",
+   "license": "MIT",
+   "topics": [],
+   "last_push": "2026-12-10",
+   "created": "2024-08-25",
+   "archived": false,
+   "homepage": "",
+   "times_featured": 1,
+   "first_featured": "2026-12-04",
+   "episodes": [
+    {
+     "video_id": "55DdYzVJrdg",
+     "title": "Free local AI, Google design, email with your agent, and the top 10 repos of the week",
+     "date": "2026-12-04",
+     "url": "https://www.youtube.com/watch?v=55DdYzVJrdg",
+     "views": 51286,
+     "section": "Bonus Repositories"
+    }
+   ],
+   "category": "Model gateways & local AI",
+   "tags": [
+    "mobile",
+    "offline",
+    "local-llm"
+   ],
+   "summary": "Phone app that runs small language models fully offline on iOS and Android.",
+   "replaces": null,
+   "is_new": false,
+   "why_fit": null,
+   "discovery_type": null
+  },
+  {
+   "slug": "n8n-io/nod",
+   "url": "https://github.com/n8n-io/nod",
+   "labels": [
+    "Nod \u2013 Personal AI agent with its own computer"
+   ],
+   "moved_from": [],
+   "link_source": "link in video description",
+   "found_on_github": true,
+   "description": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.",
+   "stars": 7364,
+   "forks": 1078,
+   "language": "TypeScript",
+   "license": "Apache-2.0",
+   "topics": [
+    "agents",
+    "ai-agent",
+    "ai-assistant",
+    "anthropic",
+    "automation",
+    "browser-automation",
+    "computer-use",
+    "electron",
+    "llm",
+    "local-first",
+    "mcp",
+    "n8n",
+    "openai",
+    "personal-agent",
+    "personal-assistant",
+    "privacy",
+    "self-hosted",
+    "telegram-bot",
+    "typescript",
+    "whatsapp-bot"
+   ],
+   "last_push": "2026-12-11",
+   "created": "2026-09-25",
+   "archived": false,
+   "homepage": "https://nod.n8n.io/",
+   "times_featured": 1,
+   "first_featured": "2026-12-04",
+   "episodes": [
+    {
+     "video_id": "55DdYzVJrdg",
+     "title": "Free local AI, Google design, email with your agent, and the top 10 repos of the week",
+     "date": "2026-12-04",
+     "url": "https://www.youtube.com/watch?v=55DdYzVJrdg",
+     "views": 51286,
+     "section": "Top 10 GitHub Repositories"
+    }
+   ],
+   "category": "Agent frameworks & orchestration",
+   "tags": [
+    "personal-agent",
+    "computer-use",
+    "automation"
+   ],
+   "summary": "n8n's open-source personal agent with its own computer: it chases invoices, preps calls and handles routine admin.",
+   "replaces": null,
+   "is_new": false,
+   "why_fit": null,
+   "discovery_type": null
+  },
+  {
+   "slug": "elie222/botdirectory.ai",
+   "url": "https://github.com/elie222/botdirectory.ai",
+   "labels": [
+    "Bot Directory GitHub"
+   ],
+   "moved_from": [],
+   "link_source": "link in video description",
+   "found_on_github": true,
+   "description": "Open-source directory of agent-bot prompts for Grok Bot, Rakazo, and any agent \u2014 botdirectory.ai",
+   "stars": 376,
+   "forks": 140,
+   "language": "Astro",
+   "license": "MIT",
+   "topics": [
+    "agents",
+    "ai-agents",
+    "astro",
+    "automation",
+    "bots",
+    "directory",
+    "grok",
+    "grokbot",
+    "llm",
+    "prompt-engineering",
+    "prompts",
+    "rakazo"
+   ],
+   "last_push": "2026-12-09",
+   "created": "2026-08-17",
+   "archived": false,
+   "homepage": "https://botdirectory.ai",
+   "times_featured": 1,
+   "first_featured": "2026-12-08",
+   "episodes": [
+    {
+     "video_id": "g019p6TKQEk",
+     "title": "Playbook: Profit from Open Source",
+     "date": "2026-12-08",
+     "url": "https://www.youtube.com/watch?v=g019p6TKQEk",
+     "views": 30657,
+     "section": "Links Featured"
+    }
+   ],
+   "category": "Learning resources & lists",
+   "tags": [
+    "prompts",
+    "directory",
+    "agents"
+   ],
+   "summary": "Open-source directory of ready-made agent bot prompts for Grok Bot, Rakazo and other agents.",
+   "replaces": null,
+   "is_new": false,
+   "why_fit": null,
+   "discovery_type": null
+  },
+  {
+   "slug": "elie222/learn-from-open-source",
+   "url": "https://github.com/elie222/learn-from-open-source",
+   "labels": [
+    "Learn From Open Source GitHub"
+   ],
+   "moved_from": [],
+   "link_source": "link in video description",
+   "found_on_github": true,
+   "description": "A list of open source projects to learn from",
+   "stars": 705,
+   "forks": 86,
+   "language": null,
+   "license": "MIT",
+   "topics": [
+    "hacktoberfest",
+    "opensource"
+   ],
+   "last_push": "2024-04-10",
+   "created": "2023-09-12",
+   "archived": false,
+   "homepage": "",
+   "times_featured": 1,
+   "first_featured": "2026-12-08",
+   "episodes": [
+    {
+     "video_id": "g019p6TKQEk",
+     "title": "Playbook: Profit from Open Source",
+     "date": "2026-12-08",
+     "url": "https://www.youtube.com/watch?v=g019p6TKQEk",
+     "views": 30657,
+     "section": "Links Featured"
+    }
+   ],
+   "category": "Learning resources & lists",
+   "tags": [
+    "open-source",
+    "learning",
+    "list"
+   ],
+   "summary": "A list of well-built open-source projects worth studying to learn how real apps are made.",
+   "replaces": null,
+   "is_new": false,
+   "why_fit": null,
+   "discovery_type": null
   }
  ]
 }

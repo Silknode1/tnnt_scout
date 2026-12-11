@@ -47,6 +47,7 @@ The key is read only from the environment (or `.env`). The code never prints or 
 
 - `scout/constants.py`: everything to tune (sources, categories, Jev questions, weights, gates)
 - `scout/scout.py`: the pipeline
+- `scout/episodes.py`: adds repos from new episodes (public YouTube RSS feed, no extra setup), run daily before the scout
 - `site/`: the page template and `build.py` for GitHub Pages
 - `data/`: the repo index, episode list, success profiles, and scout runs
 - `.github/workflows/`: `scout.yml` (daily run), `pages.yml` (site deploy) and `ci.yml` (tests on every PR)
