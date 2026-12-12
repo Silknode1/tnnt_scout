@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11",
+ "generated": "2026-12-12",
  "source": "The Next New Thing YouTube channel (UCNZEktrsM5oJZ-MK4jKPMOQ) video descriptions; GitHub search API for repo stats",
  "repos": [
   {
@@ -23414,6 +23414,118 @@
    "why_fit": "Scout score 0.745 (momentum 0.119, upkeep 1.0, license 1.0, fit 0.89, maturity 0.993, type_checks 0.94)",
    "discovery_type": "Scout",
    "found_on": "2026-12-11"
+  },
+  {
+   "slug": "RitOnchain/awesome-free-ai-apis",
+   "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
+   "labels": [],
+   "moved_from": [],
+   "link_source": "scout",
+   "found_on_github": true,
+   "description": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
+   "stars": 2353,
+   "forks": 282,
+   "language": "Python",
+   "license": null,
+   "topics": [
+    "awesome-list",
+    "free-llm-api"
+   ],
+   "last_push": "2026-12-10",
+   "created": "2026-12-10",
+   "archived": false,
+   "homepage": "https://x.com/RitOnchain",
+   "times_featured": 0,
+   "first_featured": null,
+   "episodes": [],
+   "category": "Learning resources & lists",
+   "tags": [
+    "awesome-list",
+    "free-llm-api"
+   ],
+   "summary": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
+   "replaces": null,
+   "is_new": true,
+   "why_fit": "Scout score 0.874 (momentum 1.0, upkeep 1.0, license 0.0, fit 0.957, maturity 0.817, type_checks 0.86)",
+   "discovery_type": "Scout",
+   "found_on": "2026-12-12"
+  },
+  {
+   "slug": "RitOnchain/awesome-claude-trading",
+   "url": "https://github.com/RitOnchain/awesome-claude-trading",
+   "labels": [],
+   "moved_from": [],
+   "link_source": "scout",
+   "found_on_github": true,
+   "description": "Curated list of awesome Claude trading resources.",
+   "stars": 4397,
+   "forks": 653,
+   "language": "Python",
+   "license": null,
+   "topics": [
+    "algorithmic-trading",
+    "claude"
+   ],
+   "last_push": "2026-12-09",
+   "created": "2026-12-08",
+   "archived": false,
+   "homepage": "https://x.com/RitOnchain",
+   "times_featured": 0,
+   "first_featured": null,
+   "episodes": [],
+   "category": "Learning resources & lists",
+   "tags": [
+    "algorithmic-trading",
+    "claude"
+   ],
+   "summary": "Curated list of awesome Claude trading resources.",
+   "replaces": null,
+   "is_new": true,
+   "why_fit": "Scout score 0.79 (momentum 1.0, upkeep 1.0, license 0.0, fit 0.667, maturity 0.74, type_checks 0.765)",
+   "discovery_type": "Scout",
+   "found_on": "2026-12-12"
+  },
+  {
+   "slug": "Jaksenc/icon-design",
+   "url": "https://github.com/Jaksenc/icon-design",
+   "labels": [],
+   "moved_from": [],
+   "link_source": "scout",
+   "found_on_github": true,
+   "description": "One icon skill for Claude Code, Codex, and Cursor. Match your app's icons or draw crisp custom sets from scratch.",
+   "stars": 533,
+   "forks": 34,
+   "language": "Python",
+   "license": "MIT",
+   "topics": [
+    "agent-skills",
+    "claude-code-plugin",
+    "codex-plugin",
+    "cursor-plugin",
+    "design-systems",
+    "icon-design",
+    "svg"
+   ],
+   "last_push": "2026-12-09",
+   "created": "2026-12-09",
+   "archived": false,
+   "homepage": null,
+   "times_featured": 0,
+   "first_featured": null,
+   "episodes": [],
+   "category": "Agent skills & plugins",
+   "tags": [
+    "agent-skills",
+    "claude-code-plugin",
+    "codex-plugin",
+    "cursor-plugin"
+   ],
+   "summary": "One icon skill for Claude Code, Codex, and Cursor. Match your app's icons or draw crisp custom sets from scratch.",
+   "replaces": null,
+   "is_new": true,
+   "why_fit": "Scout score 0.704 (momentum 0.164, upkeep 1.0, license 1.0, fit 0.753, maturity 0.883, type_checks 0.9)",
+   "discovery_type": "Scout",
+   "found_on": "2026-12-12"
   }
  ]
 }
