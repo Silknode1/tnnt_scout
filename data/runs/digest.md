@@ -1,35 +1,49 @@
-# Repo scout, 2026-12-20
+# Repo scout, 2026-12-21
 
-120 new candidates, 3 kept, 108 to review.
+120 new candidates, 19 kept, 93 to review.
 
 ## Kept
 
-- **[Bndrwe/bob](https://github.com/Bndrwe/bob)** · Video, image & 3D generation · ★1994 (997.0/day) · score 0.876
-  3D modeling, lighting and path tracing for AI agents. One 1.08 MB file, no dependencies.
-- **[anshpay/simbox](https://github.com/anshpay/simbox)** · Coding agents & dev tools · ★3711 (309.2/day) · score 0.829
-  Open-source execution fabric for mobile & Apple development: Linux x86sim/KVM/Android, outbound Mac/device mesh, policy routing, .simtrace/.simstate, and visual sweeps.
-- **[chen9965/shift](https://github.com/chen9965/shift)** · Agent frameworks & orchestration · ★968 (48.4/day) · score 0.727
-  Open-source coding agent harness. Run competing patches in parallel, design tests independently, and compare diffs in Git worktrees. CLI, MCP server, web and desktop.
+- **[Sudhendra/pretrain-index](https://github.com/Sudhendra/pretrain-index)** · Memory, context & knowledge · ★1458 (729.0/day) · score 0.785
+  Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP
+- **[index2596/fly-web3-kit](https://github.com/index2596/fly-web3-kit)** · Agent skills & plugins · ★258 (258.0/day) · score 0.775
+  Production Agent Skills for Fly & Web3 Agent Skills Kit (Claude Code, Cursor, Codex, Windsurf).
+- **[EstebanHartman68/solana-security-kit](https://github.com/EstebanHartman68/solana-security-kit)** · Agent skills & plugins · ★258 (258.0/day) · score 0.775
+  Production Agent Skills for Solana & Security Agent Skills Kit (Claude Code, Cursor, Codex, Windsurf).
+- **[simmons84/supabase-kubernetes-kit](https://github.com/simmons84/supabase-kubernetes-kit)** · Agent skills & plugins · ★258 (258.0/day) · score 0.771
+  Production Agent Skills for Supabase & Kubernetes Agent Skills Kit (Claude Code, Cursor, Codex, Windsurf).
+- **[Hicks102/swift-refactor-kit](https://github.com/Hicks102/swift-refactor-kit)** · Agent skills & plugins · ★258 (258.0/day) · score 0.77
+  Production Agent Skills for Swift & Refactor Agent Skills Kit (Claude Code, Cursor, Codex, Windsurf).
+- **[crane921/skill-creator-remotion-kit](https://github.com/crane921/skill-creator-remotion-kit)** · Agent skills & plugins · ★258 (258.0/day) · score 0.768
+  Production Agent Skills for Skill Creator & Remotion Agent Skills Kit (Claude Code, Cursor, Codex, Windsurf).
+- **[nightjar38/powershell-golang-backend-kit](https://github.com/nightjar38/powershell-golang-backend-kit)** · Agent skills & plugins · ★258 (258.0/day) · score 0.767
+  Production Agent Skills for Powershell & Golang Backend Agent Skills Kit (Claude Code, Cursor, Codex, Windsurf).
+- **[lucene496/android-dotnet-kit](https://github.com/lucene496/android-dotnet-kit)** · Agent skills & plugins · ★258 (258.0/day) · score 0.765
+  Production Agent Skills for Android & Dotnet Agent Skills Kit (Claude Code, Cursor, Codex, Windsurf).
+- **[interrupthelm/prisma-neon-kit](https://github.com/interrupthelm/prisma-neon-kit)** · Agent skills & plugins · ★258 (258.0/day) · score 0.763
+  Production Agent Skills for Prisma & Neon Agent Skills Kit (Claude Code, Cursor, Codex, Windsurf).
+- **[cMclean5217/oauth-bun-kit](https://github.com/cMclean5217/oauth-bun-kit)** · Agent skills & plugins · ★258 (258.0/day) · score 0.763
+  Production Agent Skills for Oauth & Bun Agent Skills Kit (Claude Code, Cursor, Codex, Windsurf).
 
 ## Worth a look
 
-- **[LewisOrton/tailremote](https://github.com/LewisOrton/tailremote)** · Personal productivity & utilities · ★12073 (670.7/day) · score 0.808
+- **[LewisOrton/tailremote](https://github.com/LewisOrton/tailremote)** · Personal productivity & utilities · ★12738 (670.4/day) · score 0.812
   The fastest remote desktop. 0.5 MB native host (macOS · Windows · Omarchy), ultra-low-latency, butter smooth, over Tailscale & LAN.
-- **[RitOnchain/opentick](https://github.com/RitOnchain/opentick)** · Finance & trading · ★714 (714.0/day) · score 0.759
-  Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI, ~8 MB RAM, 0 dependencies. No signup, no API keys.
-- **[mxhm11cr/WSM](https://github.com/mxhm11cr/WSM)** · other · ★8055 (447.5/day) · score 0.738 · off-topic
-  Run Mac apps on Windows in their own windows, with Xcode, iOS Simulator and desktop integration. macOS 27 support is experimental. Download only from the official repository: https://github.com/mxhm11cr/WSM/releases
-- **[tiann/iDroid](https://github.com/tiann/iDroid)** · other · ★17427 (1584.3/day) · score 0.732 · off-topic
-  Open an app. You're in iOS.
-- **[azakhary/humanoit](https://github.com/azakhary/humanoit)** · Video, image & 3D generation · ★4907 (981.4/day) · score 0.724
-  Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.
-- **[anthropics/rattle](https://github.com/anthropics/rattle)** · other · ★23565 (7855.0/day) · score 0.716 · off-topic
-  
-- **[MiniMax-AI/MFlashKV](https://github.com/MiniMax-AI/MFlashKV)** · other · ★3368 (224.5/day) · score 0.709 · off-topic
-  
-- **[skuza-oss/vodka](https://github.com/skuza-oss/vodka)** · other · ★15510 (1107.9/day) · score 0.702 · off-topic
-  VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9
-- **[jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem)** · other · ★6719 (2239.7/day) · score 0.691 · off-topic
-  LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.
-- **[matheusmongarde/pulse](https://github.com/matheusmongarde/pulse)** · Self-hosted business apps · ★332 (22.1/day) · score 0.689
-  🫀 Sistema para clínicas grátis e open source: agenda com sinal no Pix, recepção com caixa, prontuário com corpo 3D, WhatsApp com IA, financeiro, CRM e o site da clínica. Roda no seu PC ou VPS.
+- **[scree5909/openapi-rest-design-kit](https://github.com/scree5909/openapi-rest-design-kit)** · Agent skills & plugins · ★258 (258.0/day) · score 0.772 · looks like a list
+  OpenAPI 3.1 Specification, REST Pagination & SDK Codegen Kit — curated Agent Skills for Claude Code, Cursor, Codex, and Windsurf.
+- **[warblerfuse549/go-code-review-kit](https://github.com/warblerfuse549/go-code-review-kit)** · Agent skills & plugins · ★258 (258.0/day) · score 0.765 · looks like a list
+  Production Agent Skills for Go & Code Review Agent Skills Kit (Claude Code, Cursor, Codex, Windsurf).
+- **[loafmint/prisma-drizzle-kit](https://github.com/loafmint/prisma-drizzle-kit)** · Agent skills & plugins · ★258 (258.0/day) · score 0.765 · looks like a list
+  Prisma v7, Drizzle ORM & Type-Safe SQL Migrations Kit — curated Agent Skills for Claude Code, Cursor, Codex, and Windsurf.
+- **[artifactprairie/r3f-drei-kit](https://github.com/artifactprairie/r3f-drei-kit)** · Agent skills & plugins · ★258 (258.0/day) · score 0.76 · looks like a list
+  React Three Fiber (R3F), Drei Helpers & Physics Kit — curated Agent Skills for Claude Code, Cursor, Codex, and Windsurf.
+- **[trailansible/rust-golang-kit](https://github.com/trailansible/rust-golang-kit)** · Agent skills & plugins · ★258 (258.0/day) · score 0.758 · looks like a list
+  Systems engineering Agent Skills for Rust, Axum, Tokio async runtimes, Tauri v2 desktop apps, WebAssembly, and Go microservices.
+- **[mxhm11cr/WSM](https://github.com/mxhm11cr/WSM)** · other · ★8134 (428.1/day) · score 0.756 · off-topic
+  Run Mac apps on Windows in separate windows or use the full desktop in Mac mode. Generally stable with macOS Tahoe; macOS 27 remains experimental. Download only from the official repository: https://github.com/mxhm11cr/WSM/releases
+- **[kotlin57/kubernetes-helm-kit](https://github.com/kotlin57/kubernetes-helm-kit)** · Agent skills & plugins · ★258 (258.0/day) · score 0.751 · looks like a list
+  Kubernetes Workloads, Helm Charts & GitOps ArgoCD Kit — curated Agent Skills for Claude Code, Cursor, Codex, and Windsurf.
+- **[mutex391/terraform-aws-kit](https://github.com/mutex391/terraform-aws-kit)** · Agent skills & plugins · ★258 (258.0/day) · score 0.75 · looks like a list
+  Terraform IaC, AWS Serverless & Cloud Architecture Kit — curated Agent Skills for Claude Code, Cursor, Codex, and Windsurf.
+- **[shepherd73/svelte-5-runes-kit](https://github.com/shepherd73/svelte-5-runes-kit)** · Agent skills & plugins · ★258 (258.0/day) · score 0.745 · looks like a list
+  Svelte 5 Runes, SvelteKit Form Actions & SSR Kit — curated Agent Skills for Claude Code, Cursor, Codex, and Windsurf.
