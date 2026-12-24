@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22",
+ "generated": "2026-12-24",
  "source": "The Next New Thing YouTube channel (UCNZEktrsM5oJZ-MK4jKPMOQ) video descriptions; GitHub search API for repo stats",
  "repos": [
   {
@@ -26364,6 +26364,50 @@
    "why_fit": "Scout score 0.713 (momentum 0.027, upkeep 1.0, license 1.0, fit 0.813, maturity 0.997, type_checks 0.97)",
    "discovery_type": "Scout",
    "found_on": "2026-12-22"
+  },
+  {
+   "slug": "current/matter",
+   "url": "https://github.com/current/matter",
+   "labels": [],
+   "moved_from": [],
+   "link_source": "scout",
+   "found_on_github": true,
+   "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+   "stars": 332,
+   "forks": 28,
+   "language": "TypeScript",
+   "license": "MIT",
+   "topics": [
+    "ai-agents",
+    "claude-code",
+    "codex",
+    "coding-agents",
+    "developer-tools",
+    "electron",
+    "macos",
+    "opencode",
+    "typescript"
+   ],
+   "last_push": "2026-12-24",
+   "created": "2026-12-15",
+   "archived": false,
+   "homepage": "https://matter.pm",
+   "times_featured": 0,
+   "first_featured": null,
+   "episodes": [],
+   "category": "Agent frameworks & orchestration",
+   "tags": [
+    "ai-agents",
+    "claude-code",
+    "codex",
+    "coding-agents"
+   ],
+   "summary": "The best way to control Claude Code, Codex and more from any computer or phone",
+   "replaces": null,
+   "is_new": true,
+   "why_fit": "Scout score 0.716 (momentum 0.029, upkeep 1.0, license 1.0, fit 0.897, maturity 0.99, type_checks 0.905)",
+   "discovery_type": "Scout",
+   "found_on": "2026-12-24"
   }
  ]
 }
