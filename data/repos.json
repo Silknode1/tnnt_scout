@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25",
+ "generated": "2026-12-26",
  "source": "The Next New Thing YouTube channel (UCNZEktrsM5oJZ-MK4jKPMOQ) video descriptions; GitHub search API for repo stats",
  "repos": [
   {
@@ -26522,6 +26522,96 @@
    "why_fit": "Scout score 0.706 (momentum 0.105, upkeep 1.0, license 1.0, fit 0.767, maturity 0.91, type_checks 0.95)",
    "discovery_type": "Scout",
    "found_on": "2026-12-25"
+  },
+  {
+   "slug": "context-dot-dev/blood-browser",
+   "url": "https://github.com/context-dot-dev/blood-browser",
+   "labels": [],
+   "moved_from": [],
+   "link_source": "scout",
+   "found_on_github": true,
+   "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
+   "stars": 1219,
+   "forks": 74,
+   "language": "JavaScript",
+   "license": "MIT",
+   "topics": [
+    "automation",
+    "blood",
+    "browser",
+    "cdp",
+    "headless-browser",
+    "mcp",
+    "playwright",
+    "puppeteer",
+    "selenium",
+    "web-scraping"
+   ],
+   "last_push": "2026-12-26",
+   "created": "2026-12-25",
+   "archived": false,
+   "homepage": "https://bloodbrowser.context.dev",
+   "times_featured": 0,
+   "first_featured": null,
+   "episodes": [],
+   "category": "Browser automation & scraping",
+   "tags": [
+    "automation",
+    "blood",
+    "browser",
+    "cdp"
+   ],
+   "summary": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
+   "replaces": null,
+   "is_new": true,
+   "why_fit": "Scout score 0.785 (momentum 0.784, upkeep 1.0, license 1.0, fit 0.76, maturity 0.98, type_checks 0.45)",
+   "discovery_type": "Scout",
+   "found_on": "2026-12-26"
+  },
+  {
+   "slug": "pingdotgg/t3os",
+   "url": "https://github.com/pingdotgg/t3os",
+   "labels": [],
+   "moved_from": [],
+   "link_source": "scout",
+   "found_on_github": true,
+   "description": "An OS for your agents. Pretty sloppy. Early alpha. Be careful.",
+   "stars": 1101,
+   "forks": 67,
+   "language": "Python",
+   "license": "MIT",
+   "topics": [
+    "ai-agents",
+    "autoinstall",
+    "claude-code",
+    "codex",
+    "computer-use",
+    "homelab",
+    "mini-pc",
+    "self-hosted",
+    "t3-code",
+    "ubuntu"
+   ],
+   "last_push": "2026-12-26",
+   "created": "2026-12-21",
+   "archived": false,
+   "homepage": "https://t3os.dev",
+   "times_featured": 0,
+   "first_featured": null,
+   "episodes": [],
+   "category": "Coding agents & dev tools",
+   "tags": [
+    "ai-agents",
+    "autoinstall",
+    "claude-code",
+    "codex"
+   ],
+   "summary": "An OS for your agents. Pretty sloppy. Early alpha. Be careful.",
+   "replaces": null,
+   "is_new": true,
+   "why_fit": "Scout score 0.718 (momentum 0.477, upkeep 1.0, license 1.0, fit 0.687, maturity 0.68, type_checks 0.8)",
+   "discovery_type": "Scout",
+   "found_on": "2026-12-26"
   }
  ]
 }
