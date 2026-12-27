@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26",
+ "generated": "2026-12-27",
  "source": "The Next New Thing YouTube channel (UCNZEktrsM5oJZ-MK4jKPMOQ) video descriptions; GitHub search API for repo stats",
  "repos": [
   {
@@ -26612,6 +26612,35 @@
    "why_fit": "Scout score 0.718 (momentum 0.477, upkeep 1.0, license 1.0, fit 0.687, maturity 0.68, type_checks 0.8)",
    "discovery_type": "Scout",
    "found_on": "2026-12-26"
+  },
+  {
+   "slug": "Taichu-AI/ZDTaichu5.1-4B",
+   "url": "https://github.com/Taichu-AI/ZDTaichu5.1-4B",
+   "labels": [],
+   "moved_from": [],
+   "link_source": "scout",
+   "found_on_github": true,
+   "description": "ZDTaichu5.1-4B: A Multimodal Foundation Model for Physical World Understanding and Long-Horizon Embodied Action",
+   "stars": 2541,
+   "forks": 3,
+   "language": "Python",
+   "license": "Apache-2.0",
+   "topics": [],
+   "last_push": "2026-12-25",
+   "created": "2026-12-18",
+   "archived": false,
+   "homepage": "https://taichu-ai.github.io/ZDTaichu5.1-4B/",
+   "times_featured": 0,
+   "first_featured": null,
+   "episodes": [],
+   "category": "Robotics, vision & world models",
+   "tags": [],
+   "summary": "ZDTaichu5.1-4B: A Multimodal Foundation Model for Physical World Understanding and Long-Horizon Embodied Action",
+   "replaces": null,
+   "is_new": true,
+   "why_fit": "Scout score 0.919 (momentum 1.0, upkeep 1.0, license 1.0, fit 0.703, maturity 0.953, type_checks 0.925)",
+   "discovery_type": "Scout",
+   "found_on": "2026-12-27"
   }
  ]
 }
