@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27",
+ "generated": "2026-12-28",
  "source": "The Next New Thing YouTube channel (UCNZEktrsM5oJZ-MK4jKPMOQ) video descriptions; GitHub search API for repo stats",
  "repos": [
   {
@@ -26641,6 +26641,101 @@
    "why_fit": "Scout score 0.919 (momentum 1.0, upkeep 1.0, license 1.0, fit 0.703, maturity 0.953, type_checks 0.925)",
    "discovery_type": "Scout",
    "found_on": "2026-12-27"
+  },
+  {
+   "slug": "AgentlyLabs/OpenFactory",
+   "url": "https://github.com/AgentlyLabs/OpenFactory",
+   "labels": [],
+   "moved_from": [],
+   "link_source": "scout",
+   "found_on_github": true,
+   "description": "The open standard for AI factories, running on the AI plans you already pay for. Connect Claude Code, Codex, Grok and more in one terminal: one AI builds, another reviews, and you make the decisions.",
+   "stars": 812,
+   "forks": 96,
+   "language": "JavaScript",
+   "license": "MIT",
+   "topics": [
+    "agents-md",
+    "claude-code",
+    "codex",
+    "coding-agents",
+    "software-factory"
+   ],
+   "last_push": "2026-12-28",
+   "created": "2026-12-24",
+   "archived": false,
+   "homepage": "https://openfactory.agently.dev",
+   "times_featured": 0,
+   "first_featured": null,
+   "episodes": [],
+   "category": "Agent frameworks & orchestration",
+   "tags": [
+    "agents-md",
+    "claude-code",
+    "codex",
+    "coding-agents"
+   ],
+   "summary": "The open standard for AI factories, running on the AI plans you already pay for. Connect Claude Code, Codex, Grok and more in one terminal: one AI builds, another reviews, and you make the decisions.",
+   "replaces": null,
+   "is_new": true,
+   "why_fit": "Scout score 0.747 (momentum 0.159, upkeep 1.0, license 1.0, fit 0.843, maturity 0.997, type_checks 0.945)",
+   "discovery_type": "Scout",
+   "found_on": "2026-12-28"
+  },
+  {
+   "slug": "oy-ai/konyok",
+   "url": "https://github.com/oy-ai/konyok",
+   "labels": [],
+   "moved_from": [],
+   "link_source": "scout",
+   "found_on_github": true,
+   "description": "Local LLM inference engine in Rust for Macs with Apple silicon. More than 2x llama.cpp at 64 parallel requests. OpenAI-compatible server, GGUF, continuous batching, MTP.",
+   "stars": 545,
+   "forks": 2,
+   "language": "Rust",
+   "license": "Apache-2.0",
+   "topics": [
+    "ai",
+    "apple-silicon",
+    "continuous-batching",
+    "cubecl",
+    "gguf",
+    "gpu",
+    "inference-engine",
+    "llama-cpp",
+    "llm",
+    "llm-inference",
+    "local-llm",
+    "machine-learning",
+    "macos",
+    "metal",
+    "mixture-of-experts",
+    "openai-api",
+    "qwen",
+    "rust",
+    "self-hosted",
+    "speculative-decoding"
+   ],
+   "last_push": "2026-12-28",
+   "created": "2026-12-22",
+   "archived": false,
+   "homepage": "https://oy-ai.dev/",
+   "times_featured": 0,
+   "first_featured": null,
+   "episodes": [],
+   "category": "Model gateways & local AI",
+   "tags": [
+    "ai",
+    "apple-silicon",
+    "continuous-batching",
+    "cubecl"
+   ],
+   "summary": "Local LLM inference engine in Rust for Macs with Apple silicon. More than 2x llama.cpp at 64 parallel requests. OpenAI-compatible server, GGUF, continuous batching, MTP.",
+   "replaces": null,
+   "is_new": true,
+   "why_fit": "Scout score 0.727 (momentum 0.178, upkeep 1.0, license 1.0, fit 0.723, maturity 0.977, type_checks 0.955)",
+   "discovery_type": "Scout",
+   "found_on": "2026-12-28"
   }
  ]
 }
