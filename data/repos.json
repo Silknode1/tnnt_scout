@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31",
+ "generated": "2027-01-01",
  "source": "The Next New Thing YouTube channel (UCNZEktrsM5oJZ-MK4jKPMOQ) video descriptions; GitHub search API for repo stats",
  "repos": [
   {
@@ -27192,6 +27192,49 @@
    "why_fit": "Scout score 0.7 (momentum 0.046, upkeep 1.0, license 1.0, fit 0.907, maturity 0.99, type_checks 0.793)",
    "discovery_type": "Scout",
    "found_on": "2026-12-31"
+  },
+  {
+   "slug": "anomalyco/bleed",
+   "url": "https://github.com/anomalyco/bleed",
+   "labels": [],
+   "moved_from": [],
+   "link_source": "scout",
+   "found_on_github": true,
+   "description": "A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.",
+   "stars": 1559,
+   "forks": 86,
+   "language": null,
+   "license": "MIT",
+   "topics": [
+    "blood",
+    "design-tool",
+    "graphics-editor",
+    "local-first",
+    "mcp",
+    "photo-editor",
+    "webassembly",
+    "webgpu"
+   ],
+   "last_push": "2027-01-01",
+   "created": "2026-12-29",
+   "archived": false,
+   "homepage": "https://bleed.build",
+   "times_featured": 0,
+   "first_featured": null,
+   "episodes": [],
+   "category": "Design & UI",
+   "tags": [
+    "blood",
+    "design-tool",
+    "graphics-editor",
+    "local-first"
+   ],
+   "summary": "A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.",
+   "replaces": null,
+   "is_new": true,
+   "why_fit": "Scout score 0.744 (momentum 0.456, upkeep 1.0, license 1.0, fit 0.697, maturity 0.957, type_checks 0.737)",
+   "discovery_type": "Scout",
+   "found_on": "2027-01-01"
   }
  ]
 }
